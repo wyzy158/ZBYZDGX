@@ -1,5 +1,5 @@
 更新时间,#genre#
-20261218 12:30,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
+20261218 12:44,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
 
 
 央视频道,#genre#
@@ -379,33 +379,6 @@ CHC动作电影,http://113.26.251.182:8009/hls/83/index.m3u8
 CHC动作电影,http://www.zyxrmt.cn:8009/hls/83/index.m3u8
 
 
-电视剧频道,#genre#
-
-
-综艺频道,#genre#
-
-
-NewTV,#genre#
-
-
-iHOT,#genre#
-
-
 体育频道,#genre#
 广东体育,http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 广东体育,http://120.238.84.45:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-
-
-咪咕直播,#genre#
-
-
-埋堆堆,#genre#
-
-
-音乐频道,#genre#
-
-
-游戏频道,#genre#
-
-
-解说频道,#genre#

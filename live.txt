@@ -1,5 +1,5 @@
 更新时间,#genre#
-20261218 12:30,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
+20261218 12:44,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
 
 
 央视频道,#genre#
@@ -379,36 +379,9 @@ CHC动作电影,http://113.26.251.182:8009/hls/83/index.m3u8
 CHC动作电影,http://www.zyxrmt.cn:8009/hls/83/index.m3u8
 
 
-电视剧频道,#genre#
-
-
-综艺频道,#genre#
-
-
-NewTV,#genre#
-
-
-iHOT,#genre#
-
-
 体育频道,#genre#
 广东体育,http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 广东体育,http://120.238.84.45:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-
-
-咪咕直播,#genre#
-
-
-埋堆堆,#genre#
-
-
-音乐频道,#genre#
-
-
-游戏频道,#genre#
-
-
-解说频道,#genre#
 
 
 儿童频道,#genre#
@@ -637,19 +610,10 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 铜陵新闻综合,https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
 
 
-海南频道,#genre#
-
-
 内蒙频道,#genre#
 内蒙少儿,http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
 内蒙文体,http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
 内蒙经济,http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
-
-
-辽宁频道,#genre#
-
-
-陕西频道,#genre#
 
 
 山西频道,#genre#
@@ -658,12 +622,6 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 怀仁综合,https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
 汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
 长子综合,https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd
-
-
-云南频道,#genre#
-
-
-北京频道,#genre#
 
 
 重庆频道,#genre#
@@ -690,19 +648,10 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 来宾综合,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 
 
-贵州频道,#genre#
-
-
 河北频道,#genre#
 邯郸公共频道,https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-
-
-河南频道,#genre#
-
-
-黑龙江频道,#genre#
 
 
 吉林频道,#genre#
@@ -710,15 +659,6 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 延边卫视,http://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 延边朝鲜语综合,https://srs.iyb983.cn/video/ybtv1/index.m3u8
-
-
-江西频道,#genre#
-
-
-宁夏频道,#genre#
-
-
-青海频道,#genre#
 
 
 四川频道,#genre#
@@ -735,21 +675,6 @@ Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 
 
-天津频道,#genre#
-
-
 新疆频道,#genre#
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
-
-
-春晚,#genre#
-
-
-直播中国,#genre#
-
-
-MTV,#genre#
-
-
-收音机频道,#genre#
