@@ -94,7 +94,7 @@ python local_check.py --min-kbps 200  # 还要求首包速度 ≥200KB/s
 
 1.  **添加直播源**：
     - 打开你的 IPTV 播放器（如 TiviMate, Perfect Player, 电视家等）。
-    - 在源设置中，粘贴 `live.m3u` 或 `live.txt` 的直链地址。
+    - 粘贴 `live.m3u` 或 `live.txt` 的直链地址。
 2.  **配置 EPG 节目单**：
     - 在播放器的 EPG 设置中，粘贴 `e.xml` 或 `e.xml.gz` 的直链地址。
 3.  **启用台标**：
