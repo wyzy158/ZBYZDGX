@@ -133,10 +133,4 @@ python local_check.py --min-kbps 200  # 还要求首包速度 ≥200KB/s
 
 ---
 
-## 🎁 支持与赞赏
-如果这个工具对您有帮助，并希望支持项目的持续维护与优化，欢迎通过下方的赞赏码给予鼓励。感谢您的认可！
-
-![赞赏码](https://raw.githubusercontent.com/CCSH/CCSH/refs/heads/main/ccsh.png)
-
----
 **祝您使用愉快！**
