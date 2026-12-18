@@ -594,6 +594,8 @@ def generate_live_text(classifier: ChannelClassifier, main_dict: dict, lite_sort
     for chn_type in lite_sort:
         chn_data = classifier.get_channel_data(chn_type)
         sorted_data = sort_channel_data(chn_data, chn_type, main_dict[chn_type])
+        if not sorted_data:      # 没有可用源的分类不输出，避免只剩一个空标题
+            continue
         lite_lines += [f"{chn_type},#genre#"] + sorted_data + ['\n']
     lite_lines = lite_lines[:-1] if lite_lines and lite_lines[-1] == '\n' else lite_lines
 
@@ -611,6 +613,8 @@ def generate_live_text(classifier: ChannelClassifier, main_dict: dict, lite_sort
         chn_data = classifier.get_channel_data(chn_type)
         sort_list = main_dict.get(chn_type, []) or classifier.local_dict.get(chn_type, [])
         sorted_data = sort_channel_data(chn_data, chn_type, sort_list)
+        if not sorted_data:      # 同上：空分类不输出标题
+            continue
         full_lines += [f"{chn_type},#genre#"] + sorted_data + ['\n']
     full_lines = full_lines[:-1] if full_lines and full_lines[-1] == '\n' else full_lines
 
