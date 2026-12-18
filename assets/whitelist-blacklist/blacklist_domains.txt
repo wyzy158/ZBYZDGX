@@ -14,3 +14,7 @@ alist.xicp.fun
 php.jdshipin.com
 r.jdshipin.com
 ls.qingting.fm
+
+# 2026-12-18 人工剔除：CCTV1 真 1080p 50fps，但拉播放列表 3.4s + 首分片 4.2s（起播约 7.6s），
+# 实测点开要转圈；因响应时间会波动（偶有测到 3s 以内），故写死在这里彻底挡住
+59.39.89.130
