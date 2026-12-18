@@ -1,81 +1,101 @@
 name: Live Platforms
+
 on:
   schedule:
     - cron: '15 16/2 * * *'
   workflow_dispatch:
+
 jobs:
   merge-m3u:
     runs-on: ubuntu-latest
+    # 关键修复：没有这段，GITHUB_TOKEN 只有只读权限，push 必然 403
+    permissions:
+      contents: write
     env:
       MERGED_M3U: "live_platforms.m3u"
       TIMEOUT: 15
       RETRY: 3
+
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
           token: ${{ secrets.GITHUB_TOKEN }}
-          
+
       - name: 下载并合并所有M3U
         run: |
           set +e
+          SRC_DIR="_src_m3u"
+          # 修复：只在临时子目录里清空，不再删除仓库根目录的 live.m3u / live_lite.m3u
+          rm -rf "$SRC_DIR" && mkdir -p "$SRC_DIR"
+
           M3U_URLS=(
             "https://sub.ottiptv.cc/huyayqk.m3u"
             "https://sub.ottiptv.cc/douyuyqk.m3u"
             "https://sub.ottiptv.cc/bililive.m3u"
             "https://sub.ottiptv.cc/yylunbo.m3u"
           )
+
           download() {
             local url=$1 out=$2 tmp=${out}.tmp attempt=1
-            rm -f $tmp 2>/dev/null
+            rm -f "$tmp" 2>/dev/null
             while [ $attempt -le $RETRY ]; do
-              if wget -q --timeout=$TIMEOUT "$url" -O $tmp 2>/dev/null && [ -s $tmp ]; then
-                mv $tmp $out 2>/dev/null
+              if wget -q --timeout=$TIMEOUT "$url" -O "$tmp" 2>/dev/null && [ -s "$tmp" ]; then
+                mv "$tmp" "$out" 2>/dev/null
                 echo "✅ 下载成功：$out"
                 return 0
               fi
               sleep $attempt && attempt=$((attempt+1))
             done
-            rm -f $tmp 2>/dev/null && echo "⚠️ 下载失败：$out，保留旧文件"
+            rm -f "$tmp" 2>/dev/null && echo "⚠️ 下载失败：$out，本次跳过"
           }
-          find . -maxdepth 1 -name "*.m3u" -delete 2>/dev/null
-          echo "🗑️  前置清理完成：删除当前目录所有旧的M3U文件"
+
           echo "📥 开始下载M3U源文件"
           for url in "${M3U_URLS[@]}"; do
             fn=$(basename "$url" | cut -d'?' -f1 | cut -d'&' -f1)
-            download "$url" "$fn"
+            download "$url" "$SRC_DIR/$fn"
           done
-          if [ -s "yylunbo.m3u" ]; then
-            sed -i 's#https://sub.ottiptv.cc#https://yylunbo.ottiptv.cc#g' yylunbo.m3u
+
+          if [ -s "$SRC_DIR/yylunbo.m3u" ]; then
+            sed -i 's#https://sub.ottiptv.cc#https://yylunbo.ottiptv.cc#g' "$SRC_DIR/yylunbo.m3u"
             echo "🔧 YY轮播域名替换完成：sub → yylunbo"
           fi
+
           echo "🔗 开始合并为 ${MERGED_M3U}"
-          echo "#EXTM3U" > "${MERGED_M3U}" 2>/dev/null
           tmp=$(mktemp)
-          touch "$tmp"
-          for f in *.m3u; do 
-            if [ -s "$f" ]; then 
-              sed '1d' "$f" | grep -v '^$' >> "$tmp" 2>/dev/null
-            fi
+          for f in "$SRC_DIR"/*.m3u; do
+            [ -s "$f" ] || continue
+            sed '1d' "$f" | grep -v '^$' >> "$tmp" 2>/dev/null
           done
-          [ -s "$tmp" ] && awk 'NR%2==1{line=$0;next} !seen[$0]++{print line"\n"$0}' "$tmp" >> "${MERGED_M3U}" 2>/dev/null
-          rm -f "$tmp" 2>/dev/null
-          find . -maxdepth 1 -name "*.m3u" ! -name "${MERGED_M3U}" -delete 2>/dev/null
-          echo "🗑️  已删除源M3U文件，仅保留 ${MERGED_M3U}"
+
+          # 修复：一条有效源都没拿到时直接退出，绝不用空文件覆盖已发布的列表
+          if [ ! -s "$tmp" ]; then
+            echo "❌ 本次未获取到任何有效源，保留仓库原有 ${MERGED_M3U} 不动"
+            rm -rf "$tmp" "$SRC_DIR"
+            exit 0
+          fi
+
+          echo "#EXTM3U" > "${MERGED_M3U}"
+          awk 'NR%2==1{line=$0;next} !seen[$0]++{print line"\n"$0}' "$tmp" >> "${MERGED_M3U}" 2>/dev/null
+          rm -rf "$tmp" "$SRC_DIR"
+          echo "🗑️ 已清理临时目录，仅保留 ${MERGED_M3U}"
+
       - name: 配置Git并暂存文件
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add "${{ env.MERGED_M3U }}" 2>/dev/null
+          git add --force "${{ env.MERGED_M3U }}" 2>/dev/null
+
       - name: 提交并推送变更
         run: |
           if git diff --cached --quiet; then
             echo "ℹ️ 无直播平台M3U文件变更，跳过提交推送"
-          else
-            git pull --rebase origin main || true
-            git commit -m "Live Platforms: $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M') (CST)"
-            git push origin main
-            echo "✅ 直播平台M3U合并完成并推送成功"
+            exit 0
           fi
+          # 修复：先提交成干净状态，再 rebase，最后推送（原来是先 pull 后 commit，索引脏必然报错）
+          git commit -m "Live Platforms: $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M') (CST)"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main
+          echo "✅ 直播平台M3U合并完成并推送成功"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
