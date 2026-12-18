@@ -31635,3 +31635,213 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4meihd/50/index
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxtyxx/50/20250804/index.m3u8?msisdn=20261218100247ef0ff7e8a57c4c6ab1d26dd7658e0ca2&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261218100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=218.28.233.106&SecurityKey=20261218100247&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=645ac23fda33af0866011f2d56f67618		2026-12-18
 https://stream1.freetv.fun/yan-dong-min-sheng-16.ctv		2026-12-18
 http://t.061899.xyz/tl/js/js.php?id=TVB Plus		2026-12-18
+http://183.223.157.33:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-18
+http://222.134.245.16:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8		2026-12-18
+http://61.136.172.236:9901/tsfile/live/0012_1.m3u8		2026-12-18
+http://222.223.41.27:8888/hls/10/index.m3u8	1920x1080	2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/8/live.m3u8	1920x1080	2026-12-18
+http://118.193.115.2:9901/tsfile/live/0011_1.m3u8?key=txiptv	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/7/index.m3u8	1920x1080	2026-12-18
+http://122.136.195.178:8085/hls/11/index.m3u8	1920x1080	2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/14/live.m3u8	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/38/index.m3u8	1920x1080	2026-12-18
+http://120.238.84.45:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://58.56.162.102:4466/newlive/live/hls/14/live.m3u8		2026-12-18
+http://61.136.172.236:9901/tsfile/live/0128_1.m3u8		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0125_11.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/14/live.m3u8	1280x720	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/11/live.m3u8	1920x1080	2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/11/live.m3u8	1920x1080	2026-12-18
+http://118.193.115.2:9901/tsfile/live/0012_1.m3u8?key=txiptv	1920x1080	2026-12-18
+http://120.40.39.246:352/newlive/live/hls/8/live.m3u8	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/12/index.m3u8	1920x1080	2026-12-18
+http://122.136.195.178:8085/hls/10/index.m3u8	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/13/index.m3u8	1920x1080	2026-12-18
+http://222.223.41.27:8888/hls/13/index.m3u8	1920x1080	2026-12-18
+http://122.136.195.178:8085/hls/12/index.m3u8	1920x1080	2026-12-18
+http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv	1920x1080	2026-12-18
+http://60.13.52.236:65500/newlive/live/hls/12/live.m3u8	720x576	2026-12-18
+http://122.136.195.178:8085/hls/7/index.m3u8	1920x1080	2026-12-18
+http://118.193.115.2:9901/tsfile/live/0010_1.m3u8?key=txiptv	1920x1080	2026-12-18
+http://112.99.193.34:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://111.61.236.247:9081/hls/24/index.m3u8	1920x1080	2026-12-18
+http://183.129.255.66:8480/hls/8/index.m3u8	1920x1080	2026-12-18
+http://111.61.236.247:9081/hls/25/index.m3u8	1920x1080	2026-12-18
+http://222.223.41.27:8888/hls/7/index.m3u8	1920x1080	2026-12-18
+http://59.39.89.130:60901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://222.90.21.30:9901/hls/21/index.m3u8	1920x1080	2026-12-18
+http://222.223.41.27:8888/hls/11/index.m3u8	1920x1080	2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/13/live.m3u8	1920x1080	2026-12-18
+http://120.40.39.246:352/newlive/live/hls/11/live.m3u8	1920x1080	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8	1280x720	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8	1280x720	2026-12-18
+http://111.61.236.247:9081/hls/28/index.m3u8	1920x1080	2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0125_2.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0125_7.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://113.25.252.226:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0125_12.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/7/live.m3u8	1920x1080	2026-12-18
+http://120.40.39.246:352/newlive/live/hls/3/live.m3u8	1920x1080	2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/9/live.m3u8	1920x1080	2026-12-18
+http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://113.25.252.226:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/8/live.m3u8	1920x1080	2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8		2026-12-18
+http://59.39.89.130:60901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8		2026-12-18
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8	1920x1080	2026-12-18
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8	1920x1080	2026-12-18
+http://116.77.33.98:44330/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/15/live.m3u8	1920x1080	2026-12-18
+http://116.77.33.98:44330/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://113.25.252.226:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/10/live.m3u8	1920x1080	2026-12-18
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?	1920x1080	2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/14/live.m3u8	1920x1080	2026-12-18
+http://116.77.33.98:44330/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/16/live.m3u8		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/15/live.m3u8	1920x1080	2026-12-18
+http://116.77.33.98:44330/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://mg.hmysapp.cn:177/gdtv.php?id=43		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+http://121.57.88.206:898/hls/10/index.m3u8	720x576	2026-12-18
+http://221.226.51.220:50081/newlive/live/hls/18/live.m3u8		2026-12-18
+http://116.77.33.98:44330/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-18
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8		2026-12-18
+http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8	640x360	2026-12-18
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8	1920x1080	2026-12-18
+http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8	1280x720	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8	1280x720	2026-12-18
+http://61.136.172.236:9901/tsfile/live/0006_1.m3u8		2026-12-18
+http://gmxw.7766.org:808/hls/96/index.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8	1920x1080	2026-12-18
+http://gmxw.7766.org:808/hls/91/index.m3u8		2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8	1920x1080	2026-12-18
+http://xhyx.gz.cn:1698/hls/88/index.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8	1920x1080	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/99/live.m3u8		2026-12-18
+http://222.89.19.39:808/hls/43/index.m3u8	1920x1080	2026-12-18
+http://219.147.245.238:25480/newlive/live/hls/89/live.m3u8	1920x1080	2026-12-18
+http://8.134.101.151/zhejiang	1920x1080	2026-12-18
+https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8	1280x720	2026-12-18
+http://gmxw.7766.org:808/hls/45/index.m3u8		2026-12-18
+http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=9bdf2e47454de01934da3031884a364e&wsTime=1797566630	1920x1080	2026-12-18
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817	960x540	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8	1920x1080	2026-12-18
+http://183.129.255.66:8480/hls/7/index.m3u8	1920x1080	2026-12-18
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/16/index.m3u8	1920x1080	2026-12-18
+http://lxajh.top/tv/hn.php?id=hnws	1920x1080	2026-12-18
+http://gfr.x3322.net:9901/tsfile/live/1084_1.m3u8		2026-12-18
+http://gfr.x3322.net:9901/tsfile/live/1086_1.m3u8	1920x1080	2026-12-18
+http://27.129.145.110:4433/hls/33/index.m3u8	1920x1080	2026-12-18
+http://cssbyd.imwork.net:8082/hls/6/index.m3u8		2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8	1920x1080	2026-12-18
+http://182.150.23.74:808/hls/33/index.m3u8		2026-12-18
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8		2026-12-18
+http://gfr.x3322.net:9901/tsfile/live/1087_1.m3u8	1920x1080	2026-12-18
+http://gfr.x3322.net:9901/tsfile/live/1085_1.m3u8		2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8	1920x1080	2026-12-18
+http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8	1920x1080	2026-12-18
+https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8	1920x1080	2026-12-18
+http://59.39.89.130:60901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8	1920x1080	2026-12-18
+http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://118.122.144.115:8888/newlive/live/hls/17/live.m3u8	1920x1080	2026-12-18
+http://183.129.255.66:8480/hls/9/index.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8	1920x1080	2026-12-18
+http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8	1920x1080	2026-12-18
+http://183.11.239.36:808/hls/45/index.m3u8		2026-12-18
+https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?BR=td&region=shanghai		2026-12-18
+http://61.136.172.236:9901/tsfile/live/0005_1.m3u8		2026-12-18
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	960x540	2026-12-18
+http://61.136.172.236:9901/tsfile/live/0016_1.m3u8		2026-12-18
+http://120.40.39.246:352/newlive/live/hls/2/live.m3u8	1920x1080	2026-12-18
+http://8.134.101.151/hnws4k-1	3840x2160	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8	1920x1080	2026-12-18
+https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?BR=hd	960x540	2026-12-18
+http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8		2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8	1920x1080	2026-12-18
+https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8	1280x720	2026-12-18
+http://113.25.252.226:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+https://event.pull.hebtv.com/jishi/cp2.m3u8	1920x1080	2026-12-18
+https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?b=200-2100	1280x720	2026-12-18
+http://8.134.101.151/cctv10	1920x1080	2026-12-18
+https://event.pull.hebtv.com/jishi/cp1.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8	1920x1080	2026-12-18
+https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=40e0365ee12acde026019378b3270eb0	720x576	2026-12-18
+https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8	960x540	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8	1920x1080	2026-12-18
+http://cssbyd.imwork.net:8082/hls/22/index.m3u8		2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8	1920x1080	2026-12-18
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8	1920x1080	2026-12-18
+http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://www.cdnstv.com:6398/hls/1/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/2/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/3/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/4/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/5/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/6/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/7/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/8/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/9/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/10/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/11/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/12/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/13/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/14/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/15/index.m3u8		2026-12-18
+http://www.cdnstv.com:6398/hls/17/index.m3u8		2026-12-18
+http://183.11.239.36:808/hls/28/index.m3u8	720x576	2026-12-18
+http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-18
+http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
+http://61.136.172.236:9901/tsfile/live/0135_1.m3u8		2026-12-18
+http://182.150.23.74:808/hls/7/index.m3u8		2026-12-18
+http://182.150.23.74:808/hls/38/index.m3u8		2026-12-18
+http://218.13.170.98:9901/tsfile/live/1006_1.m3u8		2026-12-18
+http://gmxw.7766.org:808/hls/175/index.m3u8		2026-12-18
+http://satellitepull.cnr.cn/live/wx32nmgws/playlist.m3u8		2026-12-18
+http://gmxw.7766.org:808/hls/83/index.m3u8		2026-12-18
+https://168.sryze.cc/163189/gzxw		2026-12-18
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8	1280x720	2026-12-18
