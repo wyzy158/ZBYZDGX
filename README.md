@@ -67,6 +67,8 @@ https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{频道名}.png
 | :--- | :--- | :--- |
 | `MIN_RESOLUTION_WIDTH` / `MIN_RESOLUTION_HEIGHT` | `1920` / `1080` | 分辨率下限，低于此值剔除 |
 | `KEEP_UNKNOWN_RESOLUTION` | `False` | 探测不出的源是否保留；当前为 `False`，即**只留已确认 ≥1920×1080 的源** |
+| `VERIFY_DECLARED_RESOLUTION` | `True` | 列表声明已达标时是否再用 ffmpeg 复验真实宽高，不符以实测为准（ffmpeg 探不出时仍按声明保留） |
+| `MAX_RESPONSE_MS` | `3000` | 本机实测延迟上限（毫秒），超过不收；`0` 表示不限制 |
 | `RESOLUTION_FILTER_WORKERS` | `48` | 检测并发数 |
 | `SINGLE_CHANNEL_MAX_COUNT` | `20` | 单频道最多保留的源数（过滤后仍按此限量） |
 

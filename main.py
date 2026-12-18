@@ -25,6 +25,8 @@ USER_AGENT = "PostmanRuntime-ApipostRuntime/1.1.0"
 URL_FETCH_TIMEOUT = 10
 # 白名单测速阈值(ms)
 RESPONSE_TIME_THRESHOLD = 2000
+# 本机实测延迟上限(ms)：local_check.py 测出的耗时超过这个值的源不收（0=不限制）
+MAX_RESPONSE_MS = 3000
 # M3U相关配置
 TVG_URL = "https://github.com/CCSH/IPTV/raw/refs/heads/main/e.xml.gz"
 LOGO_URL_TPL = "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{}.png"
@@ -48,6 +50,8 @@ RESOLUTION_FILTER_WORKERS = 48
 RESOLUTION_CACHE_DAYS = 7
 # 单频道扫描窗口系数：每个频道最多检测 单频道上限×该系数 个候选源
 RESOLUTION_SCAN_FACTOR = 3
+# 是否对“列表声明已达标”的源再用 ffmpeg 复验真实宽高（防 1920x1080 声明、1280x720 实际）
+VERIFY_DECLARED_RESOLUTION = True
 # 分辨率检测报告文件名（写在仓库根目录）
 RESOLUTION_REPORT_FILE = "resolution_report.txt"
 # GitHub raw 直连失败时使用的镜像前缀（本地网络拉不到 raw 时生效，留空则关闭）
@@ -146,16 +150,18 @@ def load_blacklist_domains(file_path: str) -> list:
         print(f"[INFO] 域名黑名单规则数: {len(patterns)}")
     return patterns
 
-def load_local_alive(file_path: str) -> set:
-    """读取本机实测可播列表（耗时ms,频道,地址），返回可播 URL 集合。"""
-    alive = set()
+def load_local_alive(file_path: str) -> dict:
+    """读取本机实测可播列表（耗时ms,频道,地址），返回 {url: 耗时ms}。"""
+    alive = {}
     for line in read_txt(file_path):
         if "#genre#" in line or "," not in line or "://" not in line:
             continue
-        parts = line.split(",")
-        if len(parts) < 2:
-            continue
-        alive.add(parts[-1].strip())
+        parts = [p.strip() for p in line.split(",")]
+        try:
+            ms = float(parts[0].replace("ms", ""))
+        except ValueError:
+            ms = 0.0
+        alive[parts[-1]] = ms
     if alive:
         print(f"[INFO] 本机实测可播白名单: {len(alive)} 条")
     return alive
@@ -461,21 +467,26 @@ def collect_source_groups(dirs: dict) -> list:
             })
     return groups
 
-def build_candidates(groups: list, corrections: dict, local_alive: set = None) -> list:
+def build_candidates(groups: list, corrections: dict, local_alive: dict = None) -> list:
     """把分组内的原始行解析成候选源列表，并按单频道扫描窗口截断。
-    传了 local_alive（本机实测可播集合）时，不在其中的源直接丢弃。"""
+    传了 local_alive（本机实测 {url: 耗时ms}）时，不在其中的源直接丢弃，
+    耗时超过 MAX_RESPONSE_MS 的也丢弃。"""
     window = SINGLE_CHANNEL_MAX_COUNT * RESOLUTION_SCAN_FACTOR if SINGLE_CHANNEL_MAX_COUNT > 0 else 0
     per_channel = {}
-    candidates, skipped, not_alive = [], 0, 0
+    candidates, skipped, not_alive, slow = [], 0, 0, 0
     for gi, group in enumerate(groups):
         for raw in group["lines"]:
             parsed = parse_source_line(raw, corrections)
             if not parsed:
                 continue
             name, url = parsed
-            if local_alive and url not in local_alive:
-                not_alive += 1
-                continue
+            if local_alive is not None:
+                if url not in local_alive:
+                    not_alive += 1
+                    continue
+                if MAX_RESPONSE_MS and local_alive[url] > MAX_RESPONSE_MS:
+                    slow += 1
+                    continue
             if window and per_channel.get(name, 0) >= window:
                 skipped += 1
                 continue
@@ -483,6 +494,8 @@ def build_candidates(groups: list, corrections: dict, local_alive: set = None) -
             candidates.append((gi, name, url, f"{name},{url}"))
     if not_alive:
         print(f"[RES] 不在本机实测可播列表，已剔除: {not_alive} 条")
+    if slow:
+        print(f"[RES] 本机实测延迟超过 {MAX_RESPONSE_MS}ms，已剔除: {slow} 条")
     if skipped:
         print(f"[RES] 超出单频道扫描窗口({window}个)已跳过: {skipped} 条")
     return candidates
@@ -591,7 +604,7 @@ if __name__ == "__main__":
 
     print(f"[PROCESS] 收集所有来源")
     groups = collect_source_groups(dirs)
-    local_alive = load_local_alive(dirs["local_alive"]) if USE_LOCAL_ALIVE else set()
+    local_alive = load_local_alive(dirs["local_alive"]) if USE_LOCAL_ALIVE else None
     candidates = build_candidates(groups, corrections, local_alive)
     unique_urls = list(dict.fromkeys(c[2] for c in candidates))
     print(f"[RES] 候选源 {len(candidates)} 条，去重地址 {len(unique_urls)} 个")
@@ -605,6 +618,7 @@ if __name__ == "__main__":
                 cache_path=os.path.join(dirs["root"], "assets", "resolution_cache.txt"),
                 workers=RESOLUTION_FILTER_WORKERS,
                 cache_days=RESOLUTION_CACHE_DAYS,
+                verify_declared=VERIFY_DECLARED_RESOLUTION,
             )
             res_t0 = datetime.now()
             res_filter.prefetch(unique_urls)

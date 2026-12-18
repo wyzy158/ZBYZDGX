@@ -188,8 +188,10 @@ def probe_by_ffmpeg(url: str, timeout: int = FFPROBE_TIMEOUT) -> str:
 
 
 def detect_resolution(url: str, timeout: int = PLAYLIST_TIMEOUT,
-                      use_ffmpeg: bool = True) -> str:
-    """单地址分辨率检测：先解析播放列表，再（可选）用 ffmpeg 兜底。"""
+                      use_ffmpeg: bool = True, verify_declared: bool = False) -> str:
+    """单地址分辨率检测：先解析播放列表，再（可选）用 ffmpeg 兜底。
+    verify_declared=True 时，若列表声明的分辨率已达标，还会用 ffmpeg 复验一次真实宽高，
+    声明与实测不符就以实测为准（声明 1920x1080、实际 1280x720 的假高清会被纠出来）。"""
     lower = url.lower()
     if not lower.startswith(("http://", "https://")):
         # rtmp/rtsp 这类只能靠 ffmpeg 连一次
@@ -200,6 +202,11 @@ def detect_resolution(url: str, timeout: int = PLAYLIST_TIMEOUT,
         return UNKNOWN
     res = parse_resolution_from_m3u8(text)
     if res:
+        if verify_declared and use_ffmpeg and meets_minimum(res, MIN_WIDTH, MIN_HEIGHT):
+            real = probe_by_ffmpeg(url)
+            if real and not meets_minimum(real, MIN_WIDTH, MIN_HEIGHT):
+                print(f"[RES] 声明 {res} 实测 {real}，以实测为准: {url[:90]}")
+                return real
         return res
     # 媒体播放列表里没有 RESOLUTION，交给 ffmpeg 解一段真实画面
     return probe_by_ffmpeg(url) if use_ffmpeg else UNKNOWN
@@ -276,10 +283,12 @@ class ResolutionFilter:
     """批量探测 + 缓存 + 判定，供 main.py 调用。"""
 
     def __init__(self, cache_path: str = "", workers: int = DEFAULT_WORKERS,
-                 cache_days: int = CACHE_DAYS, use_ffmpeg: bool = True):
+                 cache_days: int = CACHE_DAYS, use_ffmpeg: bool = True,
+                 verify_declared: bool = False):
         self.cache = ResolutionCache(cache_path, cache_days) if cache_path else None
         self.workers = max(1, workers)
         self.use_ffmpeg = use_ffmpeg and ffprobe_available()
+        self.verify_declared = verify_declared and self.use_ffmpeg
         self.results = {}
         self.probed = 0
 
@@ -306,7 +315,8 @@ class ResolutionFilter:
 
     def _detect_one(self, url: str) -> str:
         try:
-            return detect_resolution(url, use_ffmpeg=self.use_ffmpeg)
+            return detect_resolution(url, use_ffmpeg=self.use_ffmpeg,
+                                     verify_declared=self.verify_declared)
         except Exception:
             return UNKNOWN
 
