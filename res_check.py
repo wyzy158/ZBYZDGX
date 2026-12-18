@@ -28,6 +28,7 @@
 """
 import os
 import re
+import ssl
 import sys
 import shutil
 import subprocess
@@ -63,16 +64,35 @@ def _encode_url(url: str) -> str:
         return url
 
 
+_SSL_NO_VERIFY = ssl.create_default_context()
+_SSL_NO_VERIFY.check_hostname = False
+_SSL_NO_VERIFY.verify_mode = ssl.CERT_NONE
+
+
+def _urlopen(req, timeout: int, context=None):
+    if context is None:
+        return urllib.request.urlopen(req, timeout=timeout)
+    return urllib.request.urlopen(req, timeout=timeout, context=context)
+
+
 def fetch_text(url: str, timeout: int = PLAYLIST_TIMEOUT) -> str:
-    """抓取播放列表文本，失败返回空串。"""
+    """抓取播放列表文本，失败返回空串。
+    很多国内 CDN 证书链不完整，校验会失败但内容可读，这种情况下跳过校验再试一次。"""
     if not url.lower().startswith(("http://", "https://")):
         return ""
     req = urllib.request.Request(_encode_url(url), headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with _urlopen(req, timeout) as resp:
             raw = resp.read(MAX_PLAYLIST_BYTES)
-    except Exception:
-        return ""
+    except Exception as e:
+        head = str(e)
+        if "CERTIFICATE_VERIFY_FAILED" not in head and "certificate verify failed" not in head:
+            return ""
+        try:
+            with _urlopen(req, timeout, _SSL_NO_VERIFY) as resp:
+                raw = resp.read(MAX_PLAYLIST_BYTES)
+        except Exception:
+            return ""
     for enc in ("utf-8", "gbk", "gb2312", "iso-8859-1"):
         try:
             return raw.decode(enc)
@@ -308,6 +328,7 @@ class ResolutionFilter:
 # 命令行：检测任意源列表
 # --------------------------------------------------------------------------- #
 def _read_source_lines(path: str):
+    """兼容 `频道,地址` 和 `耗时ms,频道,地址` 两种行格式。"""
     out = []
     try:
         with open(path, "r", encoding="utf-8") as f:
@@ -315,10 +336,12 @@ def _read_source_lines(path: str):
                 line = line.strip()
                 if not line or "#genre#" in line or "#EXTINF" in line or "," not in line:
                     continue
-                name, url = line.split(",", 1)
-                if "://" not in url:
+                parts = [p.strip() for p in line.split(",")]
+                idx = next((i for i, p in enumerate(parts) if "://" in p), None)
+                if idx is None:
                     continue
-                out.append((name.strip(), url.strip()))
+                name = parts[idx - 1] if idx >= 1 else ""
+                out.append((name, parts[idx]))
     except FileNotFoundError:
         print(f"[ERROR] 文件不存在: {path}")
     return out

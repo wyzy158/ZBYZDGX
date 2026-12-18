@@ -39,9 +39,9 @@ ENABLE_RESOLUTION_FILTER = True
 MIN_RESOLUTION_WIDTH = 1920
 MIN_RESOLUTION_HEIGHT = 1080
 # 探测不出分辨率的源如何处理：
-#   True  = 保留（推荐，避免因网络/地域限制误杀可用源）
-#   False = 只保留已确认达到下限的源（更严格，列表会变短）
-KEEP_UNKNOWN_RESOLUTION = True
+#   False = 只保留已确认达到下限的源（当前选择：只要 1920×1080 及以上，探测不出的不要）
+#   True  = 保留未知源（列表更长，但混进低画质/死链的概率也更高）
+KEEP_UNKNOWN_RESOLUTION = False
 # 分辨率检测并发数
 RESOLUTION_FILTER_WORKERS = 48
 # 分辨率缓存有效期（天），过期后重新探测

@@ -53,8 +53,9 @@ https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{频道名}.png
 
 ---
 
-## 🎚 分辨率过滤（最低 1920×1080）
-`main.py` 在分类入库前会先做一次分辨率检测，**低于 1920×1080 的源直接剔除**（1080p、2K、4K 都保留）。
+## 🎚 分辨率过滤（只要 1920×1080 及以上）
+`main.py` 在分类入库前会先做一次分辨率检测，**低于 1920×1080 的源直接剔除**（1080p、2K、4K 都保留）；
+`KEEP_UNKNOWN_RESOLUTION = False` 时，**探测不出分辨率的源也不保留**，所以输出里每一条都是已确认 ≥1080p 的源。
 
 - 检测方式：先读 m3u8 播放列表里的 `RESOLUTION` 声明（快），读不到再用 `ffprobe/ffmpeg` 解一小段拿真实宽高（准）。
 - 判定规则：宽 ≥ 1920 且 高 ≥ 1080 才保留；1280×720、1080×608、720×576 之类一律丢弃。
@@ -65,7 +66,7 @@ https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{频道名}.png
 | 开关 | 默认 | 说明 |
 | :--- | :--- | :--- |
 | `MIN_RESOLUTION_WIDTH` / `MIN_RESOLUTION_HEIGHT` | `1920` / `1080` | 分辨率下限，低于此值剔除 |
-| `KEEP_UNKNOWN_RESOLUTION` | `True` | 探测不出的源是否保留；设 `False` 则只留已确认达标的源 |
+| `KEEP_UNKNOWN_RESOLUTION` | `False` | 探测不出的源是否保留；当前为 `False`，即**只留已确认 ≥1920×1080 的源** |
 | `RESOLUTION_FILTER_WORKERS` | `48` | 检测并发数 |
 | `SINGLE_CHANNEL_MAX_COUNT` | `20` | 单频道最多保留的源数（过滤后仍按此限量） |
 
