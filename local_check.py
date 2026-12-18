@@ -122,7 +122,7 @@ def check_one(url, min_kbps=0, segments=2):
     kbps = total_kb / max(seg_ms / 1000, 0.001)
     if min_kbps and kbps < min_kbps:
         return False, f"首包太慢 {kbps:.0f}KB/s", ms
-    return True, f"{len(seg_urls)}段 {total_kb}KB {seg_ms:.0f}ms", min(ms * 2, ms + seg_ms) if seg_ms else ms
+    return True, f"{len(seg_urls)}段 {total_kb}KB {seg_ms:.0f}ms", ms + seg_ms
 
 
 def read_lines(path):
