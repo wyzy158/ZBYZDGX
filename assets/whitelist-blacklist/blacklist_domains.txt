@@ -1,0 +1,16 @@
+# 域名黑名单：一行一个域名或片段，命中即整条剔除（子串匹配，不区分大小写）
+# 用途：挡掉“假源”（返回 MP4/FLV 而不是 HLS）、以及已被证实只能连不能播的站点
+# 注意：这里只放“根本不可能播/不是直播”的站点；运营商内网源是否可用取决于你的宽带，
+#       那类请用 local_check.py 在本机实测，不要写死在这里。
+live.264788.xyz
+kkk.888.3116598.xyz
+live.metshop.top
+live.ottiptv.cc
+mursor.ottiptv.cc
+kkk.jjjj.jiduo.me
+cdn.metvbox.stream
+dassby.qqff.top
+alist.xicp.fun
+php.jdshipin.com
+r.jdshipin.com
+ls.qingting.fm

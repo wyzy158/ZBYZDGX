@@ -53,6 +53,14 @@ RESOLUTION_REPORT_FILE = "resolution_report.txt"
 # GitHub raw 直连失败时使用的镜像前缀（本地网络拉不到 raw 时生效，留空则关闭）
 RAW_GITHUB_PROXY = "https://gh-proxy.com/"
 
+# ===================== 域名黑名单 / 本地可播校验（新增） =====================
+# 域名黑名单文件：一行一个域名或片段，命中即整条剔除（按子串匹配，token 变了也挡得住）
+BLACKLIST_DOMAINS_FILE = "assets/whitelist-blacklist/blacklist_domains.txt"
+# 是否启用“本地实测可播”白名单：只保留 local_check.py 在本机实测能播的源
+# 只有该文件存在且非空时才生效；Actions 上该文件不会被生成为空，所以云端仍照旧
+USE_LOCAL_ALIVE = True
+LOCAL_ALIVE_FILE = "assets/local_alive.txt"
+
 # ===================== 通用工具函数 =====================
 def get_project_dirs() -> dict:
     script_abspath = os.path.abspath(__file__)
@@ -63,6 +71,8 @@ def get_project_dirs() -> dict:
         "whitelist_auto": os.path.join(root_dir, "assets/whitelist-blacklist/whitelist_auto.txt"),
         "blacklist_manual": os.path.join(root_dir, "assets/whitelist-blacklist/blacklist_manual.txt"),
         "whitelist_manual": os.path.join(root_dir, "assets/whitelist-blacklist/whitelist_manual.txt"),
+        "blacklist_domains": os.path.join(root_dir, BLACKLIST_DOMAINS_FILE),
+        "local_alive": os.path.join(root_dir, LOCAL_ALIVE_FILE),
         "corrections_name": os.path.join(root_dir, "assets/corrections_name.txt"),
         "urls": os.path.join(root_dir, "assets/urls.txt"),
         "main_channel": os.path.join(root_dir, "主频道"),
@@ -124,6 +134,31 @@ def load_blacklist(blacklist_auto_path: str, blacklist_manual_path: str) -> set:
     combined = set(auto_urls + manual_urls)
     print(f"[INFO] 合并黑名单URL数: {len(combined)}")
     return combined
+
+def load_blacklist_domains(file_path: str) -> list:
+    """读取域名黑名单（一行一个域名/片段，支持 # 注释），按子串匹配整条剔除。"""
+    patterns = []
+    for line in read_txt(file_path):
+        line = line.split('#', 1)[0].strip()
+        if line and "/" not in line:
+            patterns.append(line.lower())
+    if patterns:
+        print(f"[INFO] 域名黑名单规则数: {len(patterns)}")
+    return patterns
+
+def load_local_alive(file_path: str) -> set:
+    """读取本机实测可播列表（耗时ms,频道,地址），返回可播 URL 集合。"""
+    alive = set()
+    for line in read_txt(file_path):
+        if "#genre#" in line or "," not in line or "://" not in line:
+            continue
+        parts = line.split(",")
+        if len(parts) < 2:
+            continue
+        alive.add(parts[-1].strip())
+    if alive:
+        print(f"[INFO] 本机实测可播白名单: {len(alive)} 条")
+    return alive
 
 def load_corrections(corrections_path: str) -> dict:
     corrections = {}
@@ -213,10 +248,11 @@ def load_channel_dictionaries(main_dir: str, local_dir: str) -> tuple[dict, dict
 
 # ===================== 频道分类核心 =====================
 class ChannelClassifier:
-    def __init__(self, main_dict: dict, local_dict: dict, blacklist: set):
+    def __init__(self, main_dict: dict, local_dict: dict, blacklist: set, blacklist_domains: list = None):
         self.main_dict = main_dict
         self.local_dict = local_dict
         self.blacklist = blacklist
+        self.blacklist_domains = blacklist_domains or []
         self.channel_data = {}
         self.other_lines = []
         self.other_urls = set()
@@ -260,9 +296,16 @@ class ChannelClassifier:
             self.other_lines.append(line)
 
     # === 全局单频道限流 ===
+    def is_domain_blocked(self, url: str) -> bool:
+        if not self.blacklist_domains:
+            return False
+        low = url.lower()
+        return any(d in low for d in self.blacklist_domains)
+
     def classify(self, channel_name: str, channel_url: str, line: str):
-        # 先判断：黑名单/空URL → 跳过；单频道达上限 → 跳过
-        if channel_url in self.blacklist or not channel_url or self.is_single_chn_limit(channel_name):
+        # 先判断：黑名单/黑域名/空URL → 跳过；单频道达上限 → 跳过
+        if (channel_url in self.blacklist or not channel_url
+                or self.is_domain_blocked(channel_url) or self.is_single_chn_limit(channel_name)):
             return
         # 原有分类逻辑不变
         for chn_type, chn_names in self.main_dict.items():
@@ -418,22 +461,28 @@ def collect_source_groups(dirs: dict) -> list:
             })
     return groups
 
-def build_candidates(groups: list, corrections: dict) -> list:
-    """把分组内的原始行解析成候选源列表，并按单频道扫描窗口截断。"""
+def build_candidates(groups: list, corrections: dict, local_alive: set = None) -> list:
+    """把分组内的原始行解析成候选源列表，并按单频道扫描窗口截断。
+    传了 local_alive（本机实测可播集合）时，不在其中的源直接丢弃。"""
     window = SINGLE_CHANNEL_MAX_COUNT * RESOLUTION_SCAN_FACTOR if SINGLE_CHANNEL_MAX_COUNT > 0 else 0
     per_channel = {}
-    candidates, skipped = [], 0
+    candidates, skipped, not_alive = [], 0, 0
     for gi, group in enumerate(groups):
         for raw in group["lines"]:
             parsed = parse_source_line(raw, corrections)
             if not parsed:
                 continue
             name, url = parsed
+            if local_alive and url not in local_alive:
+                not_alive += 1
+                continue
             if window and per_channel.get(name, 0) >= window:
                 skipped += 1
                 continue
             per_channel[name] = per_channel.get(name, 0) + 1
             candidates.append((gi, name, url, f"{name},{url}"))
+    if not_alive:
+        print(f"[RES] 不在本机实测可播列表，已剔除: {not_alive} 条")
     if skipped:
         print(f"[RES] 超出单频道扫描窗口({window}个)已跳过: {skipped} 条")
     return candidates
@@ -535,13 +584,15 @@ if __name__ == "__main__":
     dirs = get_project_dirs()
     
     blacklist = load_blacklist(dirs["blacklist_auto"], dirs["blacklist_manual"])
+    blacklist_domains = load_blacklist_domains(dirs["blacklist_domains"])
     corrections = load_corrections(dirs["corrections_name"])
     main_dict, local_dict, lite_sort = load_channel_dictionaries(dirs["main_channel"], dirs["local_channel"])
-    classifier = ChannelClassifier(main_dict, local_dict, blacklist)
+    classifier = ChannelClassifier(main_dict, local_dict, blacklist, blacklist_domains)
 
     print(f"[PROCESS] 收集所有来源")
     groups = collect_source_groups(dirs)
-    candidates = build_candidates(groups, corrections)
+    local_alive = load_local_alive(dirs["local_alive"]) if USE_LOCAL_ALIVE else set()
+    candidates = build_candidates(groups, corrections, local_alive)
     unique_urls = list(dict.fromkeys(c[2] for c in candidates))
     print(f"[RES] 候选源 {len(candidates)} 条，去重地址 {len(unique_urls)} 个")
 

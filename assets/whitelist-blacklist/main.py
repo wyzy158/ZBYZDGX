@@ -17,6 +17,30 @@ RAW_GITHUB_PROXY = "https://gh-proxy.com/"
 blacklist_dict = {}
 urls_all_lines = []
 url_statistics = []
+BLACKLIST_DOMAINS = []   # 域名黑名单规则（blacklist_domains.txt），命中直接判死
+
+def load_blacklist_domains(file_path):
+    """读取域名黑名单（一行一个域名/片段，支持 # 注释）。"""
+    try:
+        with open(file_path, 'r', encoding='utf-8') as f:
+            return [
+                line.split('#', 1)[0].strip().lower()
+                for line in f
+                if line.split('#', 1)[0].strip() and '/' not in line.split('#', 1)[0]
+            ]
+    except FileNotFoundError:
+        return []
+    except Exception as e:
+        print(f"Read blacklist_domains error: {e}")
+        return []
+
+
+def is_domain_blocked(url):
+    if not BLACKLIST_DOMAINS:
+        return False
+    low = url.lower()
+    return any(d in low for d in BLACKLIST_DOMAINS)
+
 
 def read_txt_to_array(file_name):
     try:
@@ -114,6 +138,25 @@ def check_rtp_url(url, timeout):
         return False
 
 # 核心修复：重构check_url，所有协议统一统计真实耗时
+FAKE_MAGIC = (b"ftyp", b"FLV\x01", b"\x1aE\xdf\xa3", b"RIFF")
+
+
+def looks_playable(head: bytes) -> bool:
+    """只看响应头几 KB 判断内容是不是直播流：
+    MP4/FLV/MKV 这类点播文件、HTML/JSON 错误页 → 视为不可用。"""
+    if not head:
+        return False
+    h = head.lstrip()
+    low = h[:256].lower()
+    if h.startswith(b"#EXTM3U"):
+        return True
+    if low.startswith(b"<!doctype") or low.startswith(b"<html") or low.startswith(b"{"):
+        return False
+    if any(m in head[:32] for m in FAKE_MAGIC):
+        return False
+    return True
+
+
 def check_url(url, timeout=TIMEOUT_CHECK):
     try:
         encoded_url = quote(unquote(url), safe=':/?&=')
@@ -124,6 +167,9 @@ def check_url(url, timeout=TIMEOUT_CHECK):
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 if resp.status != 200:
                     raise Exception(f"HTTP Status Error: {resp.status}")
+                head = resp.read(4096)
+            if not looks_playable(head):
+                raise Exception("Content Not Playable")
         elif url.startswith("p3p"):
             if not check_p3p_url(encoded_url, timeout):
                 raise Exception("P3P Check Failed")
@@ -235,7 +281,12 @@ def process_line(line, whitelist):
         return None, None
     name, url = parts
     url = url.strip()
-    
+
+    # 域名黑名单命中 → 直接判死，省一次连接
+    if is_domain_blocked(url):
+        record_host(get_host_from_url(url))
+        return None, line
+
     # 白名单检测真实响应时间，仅无耗时返回时兜底0.01ms（避免1.00ms假值 链接超时了）
     if url in whitelist:
         elapsed_time, _ = check_url(url)
@@ -286,6 +337,7 @@ def get_file_paths():
         "urls": os.path.join(parent_dir, 'urls.txt'),
         "live": os.path.join(parent2_dir, 'live.txt'),
         "blacklist_auto": os.path.join(current_dir, 'blacklist_auto.txt'),
+        "blacklist_domains": os.path.join(current_dir, 'blacklist_domains.txt'),
         "others": os.path.join(parent2_dir, 'others.txt'),
         "whitelist_manual": os.path.join(current_dir, 'whitelist_manual.txt'),
         "whitelist_auto": os.path.join(current_dir, 'whitelist_auto.txt'),
@@ -294,6 +346,9 @@ def get_file_paths():
 
 if __name__ == "__main__":
     file_paths = get_file_paths()
+    BLACKLIST_DOMAINS = load_blacklist_domains(file_paths["blacklist_domains"])
+    if BLACKLIST_DOMAINS:
+        print(f"Blacklist domain rules: {len(BLACKLIST_DOMAINS)}")
     remote_urls = read_txt_to_array(file_paths["urls"])
     
     for url in remote_urls:

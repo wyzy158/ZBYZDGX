@@ -82,6 +82,32 @@ python res_check.py 你的列表.txt --min 1280x720  # 临时改下限
 
 ---
 
+## 🩺 本机可播校验（解决“列表里一堆源放不出来”）
+
+云端测速是在 GitHub 的服务器上发一次请求，看到 200 就收录；但**你家宽带能不能播**，取决于运营商、地区、是否内网白名单，两者经常完全不同——
+所以云端白名单里会混进大量“状态码 200 但一播就死”的源（返回 MP4 点播文件的假源、只有移动内网能连的地址等）。
+
+`local_check.py` 用**你自己的网络**做真播校验：播放列表必须是 HLS（`#EXTM3U`），并且真的把第一个分片下载下来确认不是空壳。
+结果写入 `assets/local_alive.txt`；`main.py` 检测到该文件存在时，只保留其中的地址作为候选源。
+
+```bash
+python local_check.py                 # 全量校验 whitelist_auto.txt
+python local_check.py --limit 300     # 先摸底 300 条
+python local_check.py --workers 96    # 加并发
+python local_check.py --host-probe 3  # 每域名先试 3 条，整域全灭的直接跳过（默认 2）
+python local_check.py --min-kbps 200  # 还要求首包速度 ≥200KB/s
+```
+
+| 开关（`main.py` 顶部） | 默认 | 说明 |
+| :--- | :--- | :--- |
+| `USE_LOCAL_ALIVE` | `True` | 是否启用本机可播白名单；文件不存在时自动跳过，不影响云端运行 |
+| `BLACKLIST_DOMAINS_FILE` | `assets/whitelist-blacklist/blacklist_domains.txt` | 域名黑名单，一行一个域名/片段，命中整条剔除 |
+
+域名黑名单也接进了云端测速脚本：命中域名的链接不发起连接直接判死；同时云端测速新增内容嗅探，
+返回 `ftyp`（MP4）、`FLV`、HTML/JSON 的地址一律不算有效源。
+
+---
+
 ## ✨ 核心功能
 - 🤖 **全自动化运维**：基于 GitHub Actions 实现定时采集、校验、更新与发布，零部署成本，无需人工干预。
 - 🎯 **多源容错机制**：主数据源失效时自动切换备用源，显著提升资源整体可用性。
