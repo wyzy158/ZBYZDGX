@@ -67,8 +67,8 @@ def _abs_url(base, ref):
     return f"{root}{folder}/{ref}"
 
 
-def check_one(url, min_kbps=0):
-    """返回 (可播bool, 说明str, 耗时ms)。"""
+def check_one(url, min_kbps=0, segments=2):
+    """返回 (可播bool, 说明str, 耗时ms)。segments>1 时要求连续多段都能下（抓“首段能拉、后面断”的假活源）。"""
     if not url.lower().startswith("http"):
         return False, "非 http 协议", 0
     try:
@@ -90,29 +90,39 @@ def check_one(url, min_kbps=0):
         return False, "m3u8 里没有分片", ms
 
     target = refs[0]
+    base = url
     if "#EXT-X-STREAM-INF" in text:          # 多码率：先取第一个子播放列表
         try:
-            st2, b2, _ = _get(_abs_url(url, target), PLAYLIST_TIMEOUT)
+            base = _abs_url(url, target)
+            st2, b2, _ = _get(base, PLAYLIST_TIMEOUT)
             text2 = b2.decode("utf-8", "ignore")
             refs2 = [x.strip() for x in text2.splitlines() if x.strip() and not x.startswith("#")]
             if not refs2:
                 return False, "子播放列表里没有分片", ms
-            target = _abs_url(_abs_url(url, target), refs2[0])
+            refs = refs2
         except Exception as e:
             return False, f"子播放列表失败 {type(e).__name__}", ms
-    else:
-        target = _abs_url(url, target)
 
-    try:
-        st3, b3, ms3 = _get(target, SEGMENT_TIMEOUT, rng="bytes=0-131071")
-    except Exception as e:
-        return False, f"分片下载失败 {type(e).__name__}", ms
-    if st3 not in (200, 206) or not b3:
-        return False, f"分片 HTTP {st3} 空内容", ms
-    kbps = len(b3) / 1024 / max(ms3 / 1000, 0.001)
+    # 连续下 N 段：只要有一段下不来，就判“看着活、实际会断”
+    seg_urls = [_abs_url(base, r) for r in refs[: max(1, segments)]]
+    seg_ms, total_kb, slowest = 0.0, 0, 0.0
+    for i, seg in enumerate(seg_urls, 1):
+        try:
+            st3, b3, ms3 = _get(seg, SEGMENT_TIMEOUT, rng="bytes=0-131071")
+        except Exception as e:
+            return False, f"第{i}段下载失败 {type(e).__name__}", ms
+        if st3 not in (200, 206) or not b3:
+            return False, f"第{i}段 HTTP {st3} 空内容", ms
+        if any(m in b3[:32] for m in FAKE_MAGIC):
+            return False, f"第{i}段是点播文件", ms
+        kb = len(b3) / 1024 / max(ms3 / 1000, 0.001)
+        slowest = max(slowest, kb)
+        total_kb += len(b3) // 1024
+        seg_ms += ms3
+    kbps = total_kb / max(seg_ms / 1000, 0.001)
     if min_kbps and kbps < min_kbps:
         return False, f"首包太慢 {kbps:.0f}KB/s", ms
-    return True, f"{len(b3)//1024}KB 首包 {ms3:.0f}ms", min(ms, ms3)
+    return True, f"{len(seg_urls)}段 {total_kb}KB {seg_ms:.0f}ms", min(ms * 2, ms + seg_ms) if seg_ms else ms
 
 
 def read_lines(path):
@@ -144,6 +154,8 @@ def main():
     ap.add_argument("--min-kbps", type=int, default=0)
     ap.add_argument("--host-probe", type=int, default=2,
                     help="先按域名抽测 N 条，整域全灭的直接跳过该域名剩余链接（0=关闭）")
+    ap.add_argument("--segments", type=int, default=1,
+                    help="连续下载几段才算活；默认 1，设 2 可抓“首段能拉、后面断”的假活源（全量耗时约翻 5 倍）")
     args = ap.parse_args()
 
     if not os.path.exists(args.source):
@@ -171,7 +183,7 @@ def main():
 
         def probe_host(host):
             for name, url in by_host[host][: args.host_probe]:
-                ok, msg, _ = check_one(url, 0)
+                ok, msg, _ = check_one(url, 0, args.segments)
                 if ok:
                     return host, True
             return host, False
@@ -188,7 +200,7 @@ def main():
     ok_rows, fail_reason = [], {}
     done = 0
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futures = {ex.submit(check_one, url, args.min_kbps): (name, url) for name, url in uniq}
+        futures = {ex.submit(check_one, url, args.min_kbps, args.segments): (name, url) for name, url in uniq}
         for fut in as_completed(futures):
             name, url = futures[fut]
             done += 1
