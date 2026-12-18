@@ -27,6 +27,10 @@ URL_FETCH_TIMEOUT = 10
 RESPONSE_TIME_THRESHOLD = 2000
 # 本机实测延迟上限(ms)：local_check.py 测出的耗时超过这个值的源不收（0=不限制）
 MAX_RESPONSE_MS = 3000
+# 每频道保底源数：优先留 MAX_RESPONSE_MS 内的源，某频道凑不够时用最快的慢源补足
+# 补源只从 MAX_RESPONSE_MS ~ RESCUE_MAX_MS 之间取，超过 RESCUE_MAX_MS 的一律不收（0=不补）
+RESCUE_MIN_PER_CHANNEL = 2
+RESCUE_MAX_MS = 5000
 # M3U相关配置
 TVG_URL = "https://github.com/CCSH/IPTV/raw/refs/heads/main/e.xml.gz"
 LOGO_URL_TPL = "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{}.png"
@@ -467,13 +471,16 @@ def collect_source_groups(dirs: dict) -> list:
             })
     return groups
 
-def build_candidates(groups: list, corrections: dict, local_alive: dict = None) -> list:
+def build_candidates(groups: list, corrections: dict, local_alive: dict = None):
     """把分组内的原始行解析成候选源列表，并按单频道扫描窗口截断。
-    传了 local_alive（本机实测 {url: 耗时ms}）时，不在其中的源直接丢弃，
-    耗时超过 MAX_RESPONSE_MS 的也丢弃。"""
+    传了 local_alive（本机实测 {url: 耗时ms}）时，不在其中的源直接丢弃；
+    耗时超过 MAX_RESPONSE_MS 的不进候选，但会收进 slow_pool 备用——
+    某频道候选不足 RESCUE_MIN_PER_CHANNEL 时再从 slow_pool 补（见 apply_channel_rescue）。
+    返回 (candidates, slow_pool)。"""
     window = SINGLE_CHANNEL_MAX_COUNT * RESOLUTION_SCAN_FACTOR if SINGLE_CHANNEL_MAX_COUNT > 0 else 0
     per_channel = {}
-    candidates, skipped, not_alive, slow = [], 0, 0, 0
+    slow_per_channel = {}
+    candidates, slow_pool, skipped, not_alive, slow = [], [], 0, 0, 0
     for gi, group in enumerate(groups):
         for raw in group["lines"]:
             parsed = parse_source_line(raw, corrections)
@@ -486,6 +493,12 @@ def build_candidates(groups: list, corrections: dict, local_alive: dict = None) 
                     continue
                 if MAX_RESPONSE_MS and local_alive[url] > MAX_RESPONSE_MS:
                     slow += 1
+                    # 备用池：只收 MAX_RESPONSE_MS ~ RESCUE_MAX_MS，每频道最多留 10 条
+                    ms = local_alive[url]
+                    if (RESCUE_MIN_PER_CHANNEL > 0 and RESCUE_MAX_MS
+                            and ms <= RESCUE_MAX_MS and slow_per_channel.get(name, 0) < 10):
+                        slow_per_channel[name] = slow_per_channel.get(name, 0) + 1
+                        slow_pool.append((gi, name, url, f"{name},{url}"))
                     continue
             if window and per_channel.get(name, 0) >= window:
                 skipped += 1
@@ -495,9 +508,51 @@ def build_candidates(groups: list, corrections: dict, local_alive: dict = None) 
     if not_alive:
         print(f"[RES] 不在本机实测可播列表，已剔除: {not_alive} 条")
     if slow:
-        print(f"[RES] 本机实测延迟超过 {MAX_RESPONSE_MS}ms，已剔除: {slow} 条")
+        print(f"[RES] 本机实测延迟超过 {MAX_RESPONSE_MS}ms，已剔除: {slow} 条"
+              f"（其中 {len(slow_pool)} 条进入保底备用池，{MAX_RESPONSE_MS}~{RESCUE_MAX_MS}ms）")
     if skipped:
         print(f"[RES] 超出单频道扫描窗口({window}个)已跳过: {skipped} 条")
+    return candidates, slow_pool
+
+def apply_channel_rescue(candidates: list, slow_pool: list, res_filter, keep_unknown: bool,
+                         local_alive: dict) -> list:
+    """每频道保底：候选源不足 RESCUE_MIN_PER_CHANNEL 的频道，用备用池里最快的慢源补足。
+    补进来的源同样要过分辨率闸门，避免补进一堆 720p 又把列表撑大。"""
+    if not slow_pool:
+        return candidates
+    ok_by_channel = {}
+    for _, name, url, _ in candidates:
+        if resolution_allowed(url, res_filter, keep_unknown):
+            ok_by_channel[name] = ok_by_channel.get(name, 0) + 1
+    pool_by_channel = {}
+    for item in slow_pool:
+        pool_by_channel.setdefault(item[1], []).append(item)
+
+    added, rescued_channels, details = [], 0, []
+    for name, items in pool_by_channel.items():
+        need = RESCUE_MIN_PER_CHANNEL - ok_by_channel.get(name, 0)
+        if need <= 0:
+            continue
+        picked, seen = [], set()
+        for item in sorted(items, key=lambda c: local_alive.get(c[2], 1e9)):
+            if len(picked) >= need:
+                break
+            if item[2] in seen or not resolution_allowed(item[2], res_filter, keep_unknown):
+                continue
+            seen.add(item[2])
+            picked.append(item)
+        if picked:
+            added.extend(picked)
+            rescued_channels += 1
+            cost = ", ".join(f"{local_alive.get(p[2], 0):.0f}ms" for p in picked)
+            details.append(f"[RES] 保底补源「{name}」：3秒内仅 {ok_by_channel.get(name, 0)} 条，补 {len(picked)} 条（{cost}）")
+    if added:
+        for line in details[:10]:
+            print(line)
+        if len(details) > 10:
+            print(f"[RES] 保底补源明细还有 {len(details) - 10} 个频道，略（仅打印前 10 个）")
+        print(f"[RES] 每频道保底共补入 {len(added)} 条（{rescued_channels} 个频道）")
+        return sorted(candidates + added, key=lambda c: c[0])
     return candidates
 
 def resolution_allowed(url: str, res_filter, keep_unknown: bool) -> bool:
@@ -605,7 +660,7 @@ if __name__ == "__main__":
     print(f"[PROCESS] 收集所有来源")
     groups = collect_source_groups(dirs)
     local_alive = load_local_alive(dirs["local_alive"]) if USE_LOCAL_ALIVE else None
-    candidates = build_candidates(groups, corrections, local_alive)
+    candidates, slow_pool = build_candidates(groups, corrections, local_alive)
     unique_urls = list(dict.fromkeys(c[2] for c in candidates))
     print(f"[RES] 候选源 {len(candidates)} 条，去重地址 {len(unique_urls)} 个")
 
@@ -621,7 +676,8 @@ if __name__ == "__main__":
                 verify_declared=VERIFY_DECLARED_RESOLUTION,
             )
             res_t0 = datetime.now()
-            res_filter.prefetch(unique_urls)
+            # 备用池（慢源）也一起测：保底补源时要按分辨率挑，否则未知会被当不合格
+            res_filter.prefetch(unique_urls + [c[2] for c in slow_pool])
             res_cost = (datetime.now() - res_t0).total_seconds()
             unknown = sum(1 for u in unique_urls if not res_filter.get(u))
             print(f"[RES] 分辨率检测完成：耗时 {res_cost:.0f}s，"
@@ -636,6 +692,14 @@ if __name__ == "__main__":
             res_filter = None
     elif ENABLE_RESOLUTION_FILTER and ResolutionFilter is None:
         print("[WARN] 未找到 res_check.py，跳过分辨率过滤")
+
+    # 每频道保底：3 秒内凑不够 2 条的频道，用备用池里最快的慢源补足（补源也要过分辨率闸门）
+    if slow_pool:
+        candidates = apply_channel_rescue(candidates, slow_pool, res_filter, keep_unknown, local_alive)
+        unique_urls = list(dict.fromkeys(c[2] for c in candidates))
+        if res_filter is not None:
+            res_filter.prefetch(unique_urls)   # 补进来的源还没测过分辨率，补测一次
+        print(f"[RES] 保底后候选源 {len(candidates)} 条，去重地址 {len(unique_urls)} 个")
 
     print(f"[PROCESS] 分类入库")
     dropped = {}
