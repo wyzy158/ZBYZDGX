@@ -2,6 +2,7 @@
 from urllib.parse import quote, unquote
 import re
 import os
+import ssl
 from datetime import datetime, timedelta, timezone
 import opencc
 
@@ -284,7 +285,10 @@ class ChannelClassifier:
 def is_m3u_content(text: str) -> bool:
     if not text:
         return False
-    first_line = text.strip().splitlines()[0].strip()
+    stripped = text.strip()
+    if not stripped:          # 全是空白/换行时 splitlines 返回空列表，直接取 [0] 会抛 IndexError
+        return False
+    first_line = stripped.splitlines()[0].strip()
     return first_line.startswith("#EXTM3U")
 
 def convert_m3u_to_txt(m3u_content: str) -> list:
@@ -303,18 +307,32 @@ def convert_m3u_to_txt(m3u_content: str) -> list:
                 txt_lines.append(line)
     return txt_lines
 
-def open_url(url: str, timeout: int):
-    """打开 URL；raw.githubusercontent.com 直连失败时自动改走镜像代理。"""
-    headers = {'User-Agent': USER_AGENT}
-    try:
-        req = urllib.request.Request(safe_quote_url(url), headers=headers)
+_SSL_NO_VERIFY = ssl.create_default_context()
+_SSL_NO_VERIFY.check_hostname = False
+_SSL_NO_VERIFY.verify_mode = ssl.CERT_NONE
+
+
+def _request(url: str, timeout: int, context=None):
+    req = urllib.request.Request(safe_quote_url(url), headers={'User-Agent': USER_AGENT})
+    if context is None:
         return urllib.request.urlopen(req, timeout=timeout)
-    except Exception:
+    return urllib.request.urlopen(req, timeout=timeout, context=context)
+
+
+def open_url(url: str, timeout: int):
+    """打开 URL；证书链不完整时降级重试，raw.githubusercontent.com 直连失败时自动改走镜像。"""
+    try:
+        return _request(url, timeout)
+    except Exception as e:
+        msg = str(e)
+        # 对方站点证书链缺中间证书时，校验会失败；只拉文本播放列表，降级跳过校验再试一次
+        if "CERTIFICATE_VERIFY_FAILED" in msg or "certificate verify failed" in msg:
+            print(f"[RETRY] 证书链校验失败，跳过校验重试: {url}")
+            return _request(url, timeout, _SSL_NO_VERIFY)
         if RAW_GITHUB_PROXY and "raw.githubusercontent.com" in url:
             proxied = RAW_GITHUB_PROXY + url
             print(f"[RETRY] 直连失败，走镜像: {proxied}")
-            req = urllib.request.Request(safe_quote_url(proxied), headers=headers)
-            return urllib.request.urlopen(req, timeout=timeout)
+            return _request(proxied, timeout)
         raise
 
 def fetch_remote_lines(url: str) -> list:
