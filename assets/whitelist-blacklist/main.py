@@ -12,6 +12,8 @@ USER_AGENT = "PostmanRuntime-ApipostRuntime/1.1.0"
 TIMEOUT_CHECK = 5
 TIMEOUT_FETCH = 8
 MAX_WORKERS = 30
+# raw.githubusercontent.com 直连失败时的镜像前缀（国内网络常见 404/超时，留空则关闭）
+RAW_GITHUB_PROXY = "https://gh-proxy.com/"
 blacklist_dict = {}
 urls_all_lines = []
 url_statistics = []
@@ -156,11 +158,25 @@ def convert_m3u_to_txt(m3u_content):
             txt_lines.append(f"{channel_name},{line}")
     return txt_lines
 
+def open_with_fallback(url, timeout):
+    """直连失败且是 GitHub raw 时，自动改走镜像。"""
+    headers = {"User-Agent": USER_AGENT}
+    try:
+        return urllib.request.urlopen(
+            urllib.request.Request(quote(unquote(url), safe=':/?&='), headers=headers),
+            timeout=timeout)
+    except Exception:
+        if RAW_GITHUB_PROXY and "raw.githubusercontent.com" in url:
+            proxied = RAW_GITHUB_PROXY + url
+            print(f"Retry via proxy: {proxied}")
+            return urllib.request.urlopen(
+                urllib.request.Request(quote(unquote(proxied), safe=':/?&='), headers=headers),
+                timeout=timeout)
+        raise
+
 def process_url(url):
     try:
-        encoded_url = quote(unquote(url), safe=':/?&=')
-        req = urllib.request.Request(encoded_url, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=TIMEOUT_FETCH) as resp:
+        with open_with_fallback(url, TIMEOUT_FETCH) as resp:
             text = resp.read().decode('utf-8', errors='replace')
             if is_m3u_content(text):
                 m3u_lines = convert_m3u_to_txt(text)

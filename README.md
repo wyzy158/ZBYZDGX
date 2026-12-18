@@ -53,6 +53,34 @@ https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{频道名}.png
 
 ---
 
+## 🎚 分辨率过滤（最低 1920×1080）
+`main.py` 在分类入库前会先做一次分辨率检测，**低于 1920×1080 的源直接剔除**（1080p、2K、4K 都保留）。
+
+- 检测方式：先读 m3u8 播放列表里的 `RESOLUTION` 声明（快），读不到再用 `ffprobe/ffmpeg` 解一小段拿真实宽高（准）。
+- 判定规则：宽 ≥ 1920 且 高 ≥ 1080 才保留；1280×720、1080×608、720×576 之类一律丢弃。
+- 结果写入 `assets/resolution_cache.txt` 缓存：已识别 7 天，未识别 3 天，避免每天重复探测。
+- 每次运行输出 `resolution_report.txt`，按分辨率分组列出被剔除的源。
+- 常用开关（`main.py` 顶部“分辨率过滤配置”）：
+
+| 开关 | 默认 | 说明 |
+| :--- | :--- | :--- |
+| `MIN_RESOLUTION_WIDTH` / `MIN_RESOLUTION_HEIGHT` | `1920` / `1080` | 分辨率下限，低于此值剔除 |
+| `KEEP_UNKNOWN_RESOLUTION` | `True` | 探测不出的源是否保留；设 `False` 则只留已确认达标的源 |
+| `RESOLUTION_FILTER_WORKERS` | `48` | 检测并发数 |
+| `SINGLE_CHANNEL_MAX_COUNT` | `20` | 单频道最多保留的源数（过滤后仍按此限量） |
+
+单独检测任意源列表：
+```bash
+python res_check.py 你的列表.txt              # 看分辨率分布
+python res_check.py 你的列表.txt --report     # 附低于下限的明细
+python res_check.py 你的列表.txt --out ok.txt # 只导出 ≥1920x1080 的源
+python res_check.py 你的列表.txt --min 1280x720  # 临时改下限
+```
+
+> 本地跑需要有 `ffmpeg`（含 `ffprobe`）；没有时只按 m3u8 声明判断，识别率会低很多。
+
+---
+
 ## ✨ 核心功能
 - 🤖 **全自动化运维**：基于 GitHub Actions 实现定时采集、校验、更新与发布，零部署成本，无需人工干预。
 - 🎯 **多源容错机制**：主数据源失效时自动切换备用源，显著提升资源整体可用性。

@@ -1,9 +1,14 @@
-import urllib.request
+﻿import urllib.request
 from urllib.parse import quote, unquote
 import re
 import os
 from datetime import datetime, timedelta, timezone
 import opencc
+
+try:
+    from res_check import ResolutionFilter
+except ImportError:  # 缺少 res_check.py 时自动降级为不过滤
+    ResolutionFilter = None
 
 # ===================== 全局核心配置 =====================
 # 指定按TXT文件内顺序排列的分类，其余自动字典序排序，按需增删
@@ -24,6 +29,28 @@ TVG_URL = "https://github.com/CCSH/IPTV/raw/refs/heads/main/e.xml.gz"
 LOGO_URL_TPL = "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{}.png"
 # 所有单个频道最多保留的有效源数量，可直接修改数字（-1=无限制）
 SINGLE_CHANNEL_MAX_COUNT = 20  
+
+# ===================== 分辨率过滤配置（新增） =====================
+# 是否开启分辨率过滤
+ENABLE_RESOLUTION_FILTER = True
+# 分辨率下限：宽、高都不低于该值才保留（默认 1920x1080）
+# 即 1920x1080 / 1920x1088 / 2560x1440 / 3840x2160 保留，720p、576p、1080x608 之类一律剔除
+MIN_RESOLUTION_WIDTH = 1920
+MIN_RESOLUTION_HEIGHT = 1080
+# 探测不出分辨率的源如何处理：
+#   True  = 保留（推荐，避免因网络/地域限制误杀可用源）
+#   False = 只保留已确认达到下限的源（更严格，列表会变短）
+KEEP_UNKNOWN_RESOLUTION = True
+# 分辨率检测并发数
+RESOLUTION_FILTER_WORKERS = 48
+# 分辨率缓存有效期（天），过期后重新探测
+RESOLUTION_CACHE_DAYS = 7
+# 单频道扫描窗口系数：每个频道最多检测 单频道上限×该系数 个候选源
+RESOLUTION_SCAN_FACTOR = 3
+# 分辨率检测报告文件名（写在仓库根目录）
+RESOLUTION_REPORT_FILE = "resolution_report.txt"
+# GitHub raw 直连失败时使用的镜像前缀（本地网络拉不到 raw 时生效，留空则关闭）
+RAW_GITHUB_PROXY = "https://gh-proxy.com/"
 
 # ===================== 通用工具函数 =====================
 def get_project_dirs() -> dict:
@@ -276,13 +303,25 @@ def convert_m3u_to_txt(m3u_content: str) -> list:
                 txt_lines.append(line)
     return txt_lines
 
-def process_remote_url(url: str, classifier: ChannelClassifier, corrections: dict):
-    print(f"[PROCESS] 拉取远程源: {url}")
-    classifier.other_lines.append(f"{url},#genre#")
+def open_url(url: str, timeout: int):
+    """打开 URL；raw.githubusercontent.com 直连失败时自动改走镜像代理。"""
+    headers = {'User-Agent': USER_AGENT}
     try:
-        headers = {'User-Agent': USER_AGENT}
         req = urllib.request.Request(safe_quote_url(url), headers=headers)
-        with urllib.request.urlopen(req, timeout=URL_FETCH_TIMEOUT) as resp:
+        return urllib.request.urlopen(req, timeout=timeout)
+    except Exception:
+        if RAW_GITHUB_PROXY and "raw.githubusercontent.com" in url:
+            proxied = RAW_GITHUB_PROXY + url
+            print(f"[RETRY] 直连失败，走镜像: {proxied}")
+            req = urllib.request.Request(safe_quote_url(proxied), headers=headers)
+            return urllib.request.urlopen(req, timeout=timeout)
+        raise
+
+def fetch_remote_lines(url: str) -> list:
+    """只负责把远程源拉取并转成 txt 行，不做分类。"""
+    print(f"[PROCESS] 拉取远程源: {url}")
+    try:
+        with open_url(url, URL_FETCH_TIMEOUT) as resp:
             data = resp.read()
             text = None
             for encoding in ['utf-8', 'gbk', 'gb2312', 'iso-8859-1']:
@@ -293,33 +332,104 @@ def process_remote_url(url: str, classifier: ChannelClassifier, corrections: dic
                     continue
             if not text:
                 print(f"[ERROR] 远程源 {url} 解码失败")
-                return
+                return []
             if is_m3u_content(text):
                 lines = convert_m3u_to_txt(text)
             else:
                 lines = [line.strip() for line in text.split('\n') if line.strip()]
         print(f"[PROCESS] 远程源 {url} 提取有效行: {len(lines)}")
-        for line in lines:
-            process_single_line(line, classifier, corrections)
-        classifier.other_lines.append('\n')
+        return lines
     except Exception as e:
         print(f"[ERROR] 处理远程源 {url} 失败: {str(e)}")
+        return []
 
-def process_single_line(line: str, classifier: ChannelClassifier, corrections: dict):
+def parse_source_line(line: str, corrections: dict):
+    """把一行原始源解析成 (频道名, 地址)，无效返回 None。"""
     if "#genre#" in line or "#EXTINF:" in line or "," not in line or "://" not in line:
-        return
+        return None
     try:
         channel_name, channel_address = line.split(',', 1)
     except ValueError:
-        return
+        return None
     # 频道名标准化（简繁转换→清理→纠错）
     channel_name = traditional_to_simplified(channel_name)
     channel_name = clean_channel_name(channel_name)
     channel_name = correct_channel_name(channel_name, corrections)
     channel_address = clean_url(channel_address)
-    new_line = f"{channel_name},{channel_address}"
-    # 传入标准化后的频道名做分类（保证计数统一）
-    classifier.classify(channel_name, channel_address, new_line)
+    if not channel_name or not channel_address:
+        return None
+    return channel_name, channel_address
+
+def collect_source_groups(dirs: dict) -> list:
+    """收集所有来源，按“来源分组”返回，保留 others.txt 的分组结构。"""
+    groups = []
+    print(f"[PROCESS] 处理手动白名单")
+    groups.append({
+        "header": "白名单,#genre#",
+        "lines": read_txt(dirs["whitelist_manual"]),
+        "trailer": None
+    })
+
+    print(f"[PROCESS] 处理自动白名单（响应时间<{RESPONSE_TIME_THRESHOLD}ms）")
+    auto_lines = []
+    for line in read_txt(dirs["whitelist_auto"]):
+        if "#genre#" in line or "," not in line or "://" not in line:
+            continue
+        parts = line.split(",")
+        if len(parts) < 2:
+            continue
+        try:
+            resp_time = float(parts[0].replace("ms", ""))
+        except ValueError:
+            resp_time = 60000
+        if resp_time < RESPONSE_TIME_THRESHOLD:
+            auto_lines.append(",".join(parts[1:]))
+    groups.append({
+        "header": "白名单测速,#genre#",
+        "lines": auto_lines,
+        "trailer": None
+    })
+
+    print(f"[PROCESS] 处理远程URL源")
+    for url in read_txt(dirs["urls"]):
+        if url.startswith("http"):
+            groups.append({
+                "header": f"{url},#genre#",
+                "lines": fetch_remote_lines(url),
+                "trailer": '\n'
+            })
+    return groups
+
+def build_candidates(groups: list, corrections: dict) -> list:
+    """把分组内的原始行解析成候选源列表，并按单频道扫描窗口截断。"""
+    window = SINGLE_CHANNEL_MAX_COUNT * RESOLUTION_SCAN_FACTOR if SINGLE_CHANNEL_MAX_COUNT > 0 else 0
+    per_channel = {}
+    candidates, skipped = [], 0
+    for gi, group in enumerate(groups):
+        for raw in group["lines"]:
+            parsed = parse_source_line(raw, corrections)
+            if not parsed:
+                continue
+            name, url = parsed
+            if window and per_channel.get(name, 0) >= window:
+                skipped += 1
+                continue
+            per_channel[name] = per_channel.get(name, 0) + 1
+            candidates.append((gi, name, url, f"{name},{url}"))
+    if skipped:
+        print(f"[RES] 超出单频道扫描窗口({window}个)已跳过: {skipped} 条")
+    return candidates
+
+def resolution_allowed(url: str, res_filter, keep_unknown: bool) -> bool:
+    """分辨率判定：宽高都不低于下限才保留；未知的按开关处理。"""
+    res = res_filter.get(url)
+    if not res:
+        return keep_unknown
+    try:
+        w, h = (int(x) for x in res.lower().split('x'))
+    except (ValueError, AttributeError):
+        return keep_unknown
+    return w >= MIN_RESOLUTION_WIDTH and h >= MIN_RESOLUTION_HEIGHT
 
 def sort_channel_data(channel_data: list, chn_type: str, cfg_list: list) -> list:
     if not channel_data:
@@ -411,33 +521,75 @@ if __name__ == "__main__":
     main_dict, local_dict, lite_sort = load_channel_dictionaries(dirs["main_channel"], dirs["local_channel"])
     classifier = ChannelClassifier(main_dict, local_dict, blacklist)
 
-    print(f"[PROCESS] 处理手动白名单")
-    whitelist_manual = read_txt(dirs["whitelist_manual"])
-    classifier.other_lines.append("白名单,#genre#")
-    for line in whitelist_manual:
-        process_single_line(line, classifier, corrections)
+    print(f"[PROCESS] 收集所有来源")
+    groups = collect_source_groups(dirs)
+    candidates = build_candidates(groups, corrections)
+    unique_urls = list(dict.fromkeys(c[2] for c in candidates))
+    print(f"[RES] 候选源 {len(candidates)} 条，去重地址 {len(unique_urls)} 个")
 
-    print(f"[PROCESS] 处理自动白名单（响应时间<{RESPONSE_TIME_THRESHOLD}ms）")
-    whitelist_auto = read_txt(dirs["whitelist_auto"])
-    classifier.other_lines.append("白名单测速,#genre#")
-    for line in whitelist_auto:
-        if "#genre#" in line or "," not in line or "://" not in line:
-            continue
-        parts = line.split(",")
-        if len(parts) < 2:
-            continue
+    # ===================== 分辨率过滤（新增） =====================
+    res_filter = None
+    keep_unknown = KEEP_UNKNOWN_RESOLUTION
+    if ENABLE_RESOLUTION_FILTER and candidates and ResolutionFilter is not None:
         try:
-            resp_time = float(parts[0].replace("ms", ""))
-        except ValueError:
-            resp_time = 60000
-        if resp_time < RESPONSE_TIME_THRESHOLD:
-            process_single_line(",".join(parts[1:]), classifier, corrections)
+            res_filter = ResolutionFilter(
+                cache_path=os.path.join(dirs["root"], "assets", "resolution_cache.txt"),
+                workers=RESOLUTION_FILTER_WORKERS,
+                cache_days=RESOLUTION_CACHE_DAYS,
+            )
+            res_t0 = datetime.now()
+            res_filter.prefetch(unique_urls)
+            res_cost = (datetime.now() - res_t0).total_seconds()
+            unknown = sum(1 for u in unique_urls if not res_filter.get(u))
+            print(f"[RES] 分辨率检测完成：耗时 {res_cost:.0f}s，"
+                  f"实际探测 {res_filter.probed} 个，缓存命中 {len(unique_urls) - res_filter.probed} 个")
+            print(f"[RES] 检测到分辨率分布: {res_filter.summary(unique_urls)}")
+            # 严格模式下若识别率过低（网络受限/未装 ffmpeg），自动放宽，避免把列表清空
+            if not keep_unknown and unknown > len(unique_urls) * 0.6:
+                print(f"[WARN] 分辨率未知占比 {unknown}/{len(unique_urls)} 过高，已自动改为保留未知源")
+                keep_unknown = True
+        except Exception as e:
+            print(f"[ERROR] 分辨率检测不可用，本次跳过过滤: {e}")
+            res_filter = None
+    elif ENABLE_RESOLUTION_FILTER and ResolutionFilter is None:
+        print("[WARN] 未找到 res_check.py，跳过分辨率过滤")
 
-    print(f"[PROCESS] 处理远程URL源")
-    urls = read_txt(dirs["urls"])
-    for url in urls:
-        if url.startswith("http"):
-            process_remote_url(url, classifier, corrections)
+    print(f"[PROCESS] 分类入库")
+    dropped = {}
+    cur_group = -1
+    for gi, name, url, line in candidates:
+        if gi != cur_group:
+            if cur_group >= 0 and groups[cur_group]["trailer"]:
+                classifier.other_lines.append(groups[cur_group]["trailer"])
+            classifier.other_lines.append(groups[gi]["header"])
+            cur_group = gi
+        if res_filter is not None and not resolution_allowed(url, res_filter, keep_unknown):
+            res = res_filter.get(url) or "unknown"
+            dropped.setdefault(res, []).append(line)
+            continue
+        classifier.classify(name, url, line)
+    if cur_group >= 0 and groups[cur_group]["trailer"]:
+        classifier.other_lines.append(groups[cur_group]["trailer"])
+
+    # 分辨率过滤结果统计 + 报告
+    if res_filter is not None:
+        drop_total = sum(len(v) for v in dropped.values())
+        print(f"[RES] 按分辨率剔除 {drop_total} 条（保留 {len(candidates) - drop_total} 条）")
+        for res, lines in sorted(dropped.items(), key=lambda kv: -len(kv[1])):
+            print(f"[RES]   剔除 {res}: {len(lines)} 条")
+        report = [
+            f"更新时间: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+            f"候选源: {len(candidates)} 条 / 去重地址: {len(unique_urls)} 个",
+            f"分辨率下限: {MIN_RESOLUTION_WIDTH}x{MIN_RESOLUTION_HEIGHT}（低于此值的已剔除），未知分辨率{'保留' if keep_unknown else '剔除'}",
+            f"剔除: {drop_total} 条",
+            "",
+            "剔除明细（分辨率 → 频道,地址）:",
+        ]
+        for res, lines in sorted(dropped.items(), key=lambda kv: -len(kv[1])):
+            report.append("")
+            report.append(f"{res} （{len(lines)} 条）")
+            report.extend(lines)
+        write_txt(os.path.join(dirs["root"], RESOLUTION_REPORT_FILE), report)
 
     print(f"[GENERATE] 生成live.txt/live_lite.txt")
     live_full, live_lite = generate_live_text(classifier, main_dict, lite_sort)
@@ -464,6 +616,9 @@ if __name__ == "__main__":
     print(f"[STAT] 执行时间: {minutes} 分 {seconds} 秒")
     print(f"[STAT] live.txt行数: {live_count}")
     print(f"[STAT] others.txt行数: {others_count}")
+    if res_filter is not None:
+        print(f"[STAT] 分辨率剔除行数: {sum(len(v) for v in dropped.values())}"
+              f"（分辨率下限 {MIN_RESOLUTION_WIDTH}x{MIN_RESOLUTION_HEIGHT}，未知分辨率{'保留' if keep_unknown else '剔除'}）")
     print("=" * 60)
 
 
