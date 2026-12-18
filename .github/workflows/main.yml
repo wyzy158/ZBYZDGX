@@ -26,17 +26,26 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install opencc-python-reimplemented
+          # 分辨率检测需要 ffmpeg/ffprobe，runner 一般自带，缺失时补装
+          if ! command -v ffprobe >/dev/null 2>&1 && ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          command -v ffprobe >/dev/null 2>&1 && echo "ffprobe: ✅" || echo "ffprobe: ❌（将只用 m3u8 声明检测分辨率）"
 
       - name: Run Python script
         run: |
-          rm -f live.txt live.m3u live_lite.txt live_lite.m3u others.txt
+          rm -f live.txt live.m3u live_lite.txt live_lite.m3u others.txt resolution_report.txt
           python main.py
 
       - name: 配置Git并暂存文件
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add live.txt live.m3u live_lite.txt live_lite.m3u others.txt
+          git add live.txt live.m3u live_lite.txt live_lite.m3u others.txt || true
+          # 分辨率检测报告 + 缓存（缓存提交后，后续运行可跳过已识别的源）
+          [ -f resolution_report.txt ] && git add resolution_report.txt
+          [ -f assets/resolution_cache.txt ] && git add assets/resolution_cache.txt
+          true
 
       - name: 提交并推送变更
         run: |
