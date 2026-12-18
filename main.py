@@ -590,6 +590,18 @@ if __name__ == "__main__":
             report.append(f"{res} （{len(lines)} 条）")
             report.extend(lines)
         write_txt(os.path.join(dirs["root"], RESOLUTION_REPORT_FILE), report)
+        # 明细同时打到标准输出，GitHub Actions 日志里可直接看到（报告文件本身不便入库时也有据可查）
+        shown = 0
+        for res, lines in sorted(dropped.items(), key=lambda kv: -len(kv[1])):
+            for ln in lines:
+                if shown >= 200:
+                    break
+                print(f"[RES]   明细 {res}: {ln}")
+                shown += 1
+            if shown >= 200:
+                break
+        if drop_total > shown:
+            print(f"[RES] 明细共 {drop_total} 条，仅打印前 {shown} 条")
 
     print(f"[GENERATE] 生成live.txt/live_lite.txt")
     live_full, live_lite = generate_live_text(classifier, main_dict, lite_sort)

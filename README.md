@@ -77,7 +77,8 @@ python res_check.py 你的列表.txt --out ok.txt # 只导出 ≥1920x1080 的�
 python res_check.py 你的列表.txt --min 1280x720  # 临时改下限
 ```
 
-> 本地跑需要有 `ffmpeg`（含 `ffprobe`）；没有时只按 m3u8 声明判断，识别率会低很多。
+> 有 `ffprobe/ffmpeg` 时探测最准；没装也不用手动配：`res_check.py` 会自动 `pip install imageio-ffmpeg` 取内置静态 ffmpeg 兜底
+> （开关 `AUTO_INSTALL_FFMPEG`）。两者都没有时才只按 m3u8 声明判断，识别率会低很多。
 
 ---
 

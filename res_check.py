@@ -47,6 +47,8 @@ UNKNOWN_CACHE_DAYS = 3      # 未识别（含网络失败）的结果只缓存 3
 MIN_WIDTH = 1920            # 分辨率下限：宽、高都不低于该值才视为合格
 MIN_HEIGHT = 1080
 UNKNOWN = ""
+AUTO_INSTALL_FFMPEG = True  # 没装 ffmpeg 时尝试 pip 安装 imageio-ffmpeg 取内置静态二进制
+_FFMPEG_PATH = None         # ffmpeg 路径缓存（首次解析后固定）
 
 _RESOLUTION_RE = re.compile(r"RESOLUTION=(\d{2,4})x(\d{2,4})", re.I)
 
@@ -94,12 +96,45 @@ def parse_resolution_from_m3u8(text: str) -> str:
     return f"{best_w}x{best_h}" if best_w and best_h else ""
 
 
+def _imageio_ffmpeg() -> str:
+    """imageio-ffmpeg 自带的静态 ffmpeg（只有 ffmpeg，没有 ffprobe），用于没装 ffmpeg 的环境。"""
+    try:
+        import imageio_ffmpeg
+        exe = imageio_ffmpeg.get_ffmpeg_exe()
+        return exe if exe and os.path.exists(exe) else ""
+    except Exception:
+        return ""
+
+
+def _pip_install(pkg: str) -> bool:
+    """尽力自动安装依赖（GitHub Actions 等没有 ffmpeg 的环境），失败静默返回 False。"""
+    if not AUTO_INSTALL_FFMPEG:
+        return False
+    try:
+        subprocess.run([sys.executable, "-m", "pip", "install", "--quiet",
+                        "--disable-pip-version-check", pkg],
+                       capture_output=True, timeout=300)
+        return True
+    except Exception:
+        return False
+
+
 def _ffprobe_bin() -> str:
     return shutil.which("ffprobe") or ""
 
 
 def _ffmpeg_bin() -> str:
-    return shutil.which("ffmpeg") or ""
+    global _FFMPEG_PATH
+    if _FFMPEG_PATH is None:
+        path = shutil.which("ffmpeg") or ""
+        if not path:
+            path = _imageio_ffmpeg()
+        if not path and _pip_install("imageio-ffmpeg"):
+            path = _imageio_ffmpeg()
+        if path:
+            print(f"[RES] 使用 ffmpeg: {path}")
+        _FFMPEG_PATH = path
+    return _FFMPEG_PATH
 
 
 def ffprobe_available() -> bool:
