@@ -77,3 +77,5 @@ https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://www.iyouhun.com/tv/zb
 https://raw.githubusercontent.com/fuxinyi0505/Ku9-IPTV-source/refs/heads/main/Ku9-IPTV-source.txt
 https://raw.githubusercontent.com/vamoschuck/TV/main/M3U
+https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.txt
+
