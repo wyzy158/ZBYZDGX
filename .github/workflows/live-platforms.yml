@@ -2,12 +2,19 @@ name: Live Platforms
 
 on:
   schedule:
-    - cron: '15 16/2 * * *'
+    # 北京时间 00:42 起每 2 小时一次（00/02/…/22）
+    - cron: '42 0-22/2 * * *'
+      timezone: 'Asia/Shanghai'
   workflow_dispatch:
+
+concurrency:
+  group: live-platforms
+  cancel-in-progress: false
 
 jobs:
   merge-m3u:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     # 关键修复：没有这段，GITHUB_TOKEN 只有只读权限，push 必然 403
     permissions:
       contents: write
@@ -94,8 +101,12 @@ jobs:
           fi
           # 修复：先提交成干净状态，再 rebase，最后推送（原来是先 pull 后 commit，索引脏必然报错）
           git commit -m "Live Platforms: $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M') (CST)"
-          git pull --rebase --autostash origin main || true
-          git push origin HEAD:main
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then echo "✅ 推送成功（第 $i 次）"; break; fi
+            echo "⚠️ 推送冲突，第 $i 次重试前先 rebase"
+            sleep 5
+            git pull --rebase --autostash origin main || true
+          done
           echo "✅ 直播平台M3U合并完成并推送成功"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

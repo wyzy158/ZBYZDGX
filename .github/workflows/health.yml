@@ -1,0 +1,57 @@
+name: Health Check
+
+# 自愈层：GitHub 的 schedule 会延迟甚至丢事件，这里每小时检查一次关键文件
+# 是否过期，过期就主动补跑对应工作流。即使某天的定时全丢，最多晚 1 小时。
+on:
+  schedule:
+    - cron: '9 * * * *'
+      timezone: 'Asia/Shanghai'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write    # 需要它才能 dispatch 别的 workflow
+
+concurrency:
+  group: health-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检查文件新鲜度并按需补跑
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          now=$(date +%s)
+
+          is_busy() {
+            gh run list --workflow "$1" --limit 10 --json status \
+              --jq '[.[]|select(.status=="in_progress" or .status=="queued")]|length' 2>/dev/null || echo 0
+          }
+
+          check() {
+            path=$1; limit_h=$2; wf=$3
+            iso=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=$path&per_page=1" \
+                  --jq '.[0].commit.committer.date' 2>/dev/null || true)
+            if [ -z "$iso" ] || [ "$iso" = "null" ]; then
+              echo "⚠️ 取不到 $path 的最后提交时间，跳过"; return
+            fi
+            ts=$(date -d "$iso" +%s)
+            age=$(( (now - ts) / 3600 ))
+            echo "📄 $path 最后更新：${age} 小时前（阈值 ${limit_h}h）"
+            if [ "$age" -ge "$limit_h" ]; then
+              if [ "$(is_busy "$wf")" != "0" ]; then
+                echo "⏳ $wf 已有任务在跑，跳过补跑"; return
+              fi
+              echo "🚑 $path 已过期，触发 $wf"
+              gh workflow run "$wf" --ref main || echo "❌ 触发 $wf 失败"
+            fi
+          }
+
+          check live.txt            26  main.yml
+          check e.xml               6   epg.yml
+          check live_platforms.m3u  4   live-platforms.yml

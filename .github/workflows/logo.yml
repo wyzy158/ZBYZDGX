@@ -7,10 +7,18 @@ env:
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * 5'
+    # 每周五 08:23（北京时间）
+    - cron: '23 8 * * 5'
+      timezone: 'Asia/Shanghai'
+
+concurrency:
+  group: logo-update
+  cancel-in-progress: false
+
 jobs:
   sync-logo:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -64,7 +72,12 @@ jobs:
           fi
           
           git commit -m "Logo Update: $(date +'%Y-%m-%d') (CST)"
-          git push origin main -f
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then echo "✅ 推送成功（第 $i 次）"; break; fi
+            echo "⚠️ 推送冲突，第 $i 次重试前先 rebase"
+            sleep 5
+            git pull origin main --rebase --autostash 2>/dev/null || true
+          done
           echo "✅ 推送成功！已新增/更新logo，旧logo已保留"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

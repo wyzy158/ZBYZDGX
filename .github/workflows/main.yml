@@ -1,12 +1,26 @@
 name: 'Live Update'
+
 on:
   schedule:
-    - cron: '0 22 * * *'
+    # 北京时间每天 06:07（timezone 指定后，cron 按本地时间解释，不用再换算 UTC）
+    # 分钟故意避开 0：GitHub 官方文档说明整点是调度高峰，任务会被延迟甚至直接丢弃
+    - cron: '7 6 * * *'
+      timezone: 'Asia/Shanghai'
+    # 兜底补跑：万一 06:07 那次被 GitHub 丢掉，07:37 再执行一次
+    # 脚本本身有「无变更就跳过提交」的判断，多跑一次不会产生多余提交
+    - cron: '37 7 * * *'
+      timezone: 'Asia/Shanghai'
   workflow_dispatch:
+
+# 同一时间只允许一个 Live Update 在跑，避免两次调度撞车互相覆盖提交
+concurrency:
+  group: live-update
+  cancel-in-progress: false
 
 jobs:
   run_job:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write  # 核心写权限，必须保留
     steps:
@@ -53,8 +67,12 @@ jobs:
             echo "ℹ️ 无直播文件修改，跳过提交推送"
           else
             git commit -m "Live Update: $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M') (CST)"
-            git pull --rebase origin main --autostash || true
-            git push origin main -f
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then echo "✅ 推送成功（第 $i 次）"; break; fi
+              echo "⚠️ 推送冲突，第 $i 次重试前先 rebase"
+              sleep 5
+              git pull --rebase --autostash origin main || true
+            done
             echo "✅ 直播文件更新并推送完成"
           fi
         env:
