@@ -31865,3 +31865,872 @@ http://play.kankanlive.com/live/1698423397390920.m3u8	720x576	2026-12-18
 http://222.169.85.8:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-18
 http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-19
 http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-19
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV1HQ/G_CCTV1HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV2HQ/G_CCTV2HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV3HQ/G_CCTV3HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV4HQ/G_CCTV4HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV5HQ/G_CCTV5HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV6HQ/G_CCTV6HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV7HQ/G_CCTV7HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV8HQ/G_CCTV8HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV9HQ/G_CCTV9HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV10HQ/G_CCTV10HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV11HQ/G_CCTV11HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV12HQ/G_CCTV12HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV13HQ/G_CCTV13HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV14HQ/G_CCTV14HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV15HQ/G_CCTV15HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV17HQ/G_CCTV17HQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_DONGNANHQ/G_DONGNANHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_DONGFANGHQ/G_DONGFANGHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_YUNNANHQ/G_YUNNANHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_BEIJINGHQ/G_BEIJINGHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_ANHUIHQ/G_ANHUIHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_SHANDONGHQ/G_SHANDONGHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_GUANGDONGHQ/G_GUANGDONGHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_JIANGSUHQ/G_JIANGSUHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_JIANGXIHQ/G_JIANGXIHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_HEBEIHQ/G_HEBEIHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_HENANHQ/G_HENANHQ.m3u8		2026-12-20
+http://shangyanlivodcdn.cmsrict.com/gitv_live/G_HUBEIHQ/G_HUBEIHQ.m3u8		2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.48:8012	1920x1080	2026-12-20
+http://liuwenxiaokevin.top:14044/rtp/233.18.204.86:5140	1920x1080	2026-12-20
+http://z.d4p.cn:8000/rtp/239.49.8.12:9418		2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.62:1524	1920x1080	2026-12-20
+http://z.d4p.cn:8000/rtp/239.49.0.126:8000		2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.60:1516		2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.9:8264	1920x1080	2026-12-20
+http://liuwenxiaokevin.top:14044/rtp/233.18.204.85:5140	1920x1080	2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.50:8020	1920x1080	2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.7:1304		2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.53:8036		2026-12-20
+http://liuwenxiaokevin.top:14044/rtp/233.18.204.87:5140	1920x1080	2026-12-20
+http://www.sjwyp.com:4022/rtp/239.254.200.53:8036	1920x1080	2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.20:9618		2026-12-20
+http://www.sjwyp.com:4022/rtp/239.254.200.56:8048	1920x1080	2026-12-20
+http://www.kaniptv.cn/mk.php?ip=sdxztest1.abcnic.com:&id=live1021		2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.56:8048	1920x1080	2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.142:8048		2026-12-20
+http://emby.xlangnan.cn:10316/rtp/239.254.200.51:8028		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.137:8036		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.172:8001		2026-12-20
+http://58.57.40.22:9901/tsfile/live/1006_1.m3u8		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.71:10710		2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.73:1568		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.87:10870		2026-12-20
+http://104.152.209.49:8181/720p/szws.m3u8		2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.16:9602		2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.77:8000		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.14:10140		2026-12-20
+http://45.192.97.170:8880/play/1855.m3u8	1280x720	2026-12-20
+http://45.192.97.170:8880/play/1869.m3u8		2026-12-20
+http://45.192.97.170:8880/play/1872.m3u8		2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.8:10080		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.74:10740		2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.82:10820		2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.17:9606		2026-12-20
+http://45.192.97.170:8880/play/1865.m3u8	1280x720	2026-12-20
+http://45.192.97.170:8880/play/1854.m3u8	1280x720	2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.112:8000		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.53:10530		2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.50:9802		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.138:8044		2026-12-20
+http://server.juzhijian.com:8822/rtp/239.16.20.89:10890		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.129:8008		2026-12-20
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.123:8164		2026-12-20
+http://home.amucn.net:8800/rtp/239.49.8.19:9614		2026-12-20
+http://joyznm.i234.me:20000/rtp/239.3.1.173:8001		2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.183:7980		2026-12-20
+https://live.264788.xyz/channel/cctv1?streamid=107a756f519973a7e95798c05737a47c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk		2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.74:10740		2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.14:10140		2026-12-20
+http://home.scanflove.com:7788/rtp/235.254.198.129:7980		2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.87:10870		2026-12-20
+http://www.wjyu.top:4022/rtp/233.18.204.81:5140	1920x1080	2026-12-20
+http://www.syy3.top:3861/rtp/239.77.1.218:5146		2026-12-20
+http://www.syy3.top:3861/rtp/239.77.1.239:5146		2026-12-20
+http://esxi.juzhijian.com:8822/rtp/239.16.20.76:10760	1920x1080	2026-12-20
+http://www.yyf1991.top:9999/rtp/233.18.204.87:5140	1920x1080	2026-12-20
+http://sdray.gicp.net:8822/rtp/239.16.20.73:10730	1920x1080	2026-12-20
+http://www.yyf1991.top:9999/rtp/233.18.204.51:5140	1920x1080	2026-12-20
+http://esxi.juzhijian.com:8822/rtp/239.16.20.74:10740	1920x1080	2026-12-20
+http://8.138.7.223/tv/migu3.php?id=gxws		2026-12-20
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=gxwshd		2026-12-20
+http://45.192.97.170:8880/play/265891.m3u8	1920x1080	2026-12-20
+http://www.taoli.website:23234/rtp/239.3.1.130:8004	1920x1080	2026-12-20
+http://z.d4p.cn:8000/rtp/239.49.8.18:9610		2026-12-20
+http://esxi.juzhijian.com:8822/rtp/239.16.20.5:10050		2026-12-20
+http://107.150.60.122/live/hewshd.m3u8		2026-12-20
+http://173.208.212.130:8181/720p/hews.m3u8		2026-12-20
+http://173.208.212.130:8181/720p/scws4k.m3u8		2026-12-20
+http://173.208.212.130:8181/1080p/gxwshd.m3u8		2026-12-20
+http://173.208.212.130:8181/1080p/cctv17.m3u8		2026-12-20
+https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk		2026-12-20
+http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.159:5146		2026-12-20
+http://go.kdsvip.top/ysp/cqws	1280x720	2026-12-20
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=hljws		2026-12-20
+http://222.169.85.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://45.192.97.170:8880/play/265899.m3u8	1920x1080	2026-12-20
+http://101.35.240.114:88/live.php?id=海南卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=重庆卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=贵州卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=天津卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=安徽卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=山东卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=辽宁卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=黑龙江卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=吉林卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=山西卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=陕西卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=甘肃卫视		2026-12-20
+http://101.35.240.114:88/live.php?id=青海卫视		2026-12-20
+http://60.174.40.117:85/tsfile/live/1028_1.m3u8?key=txiptv		2026-12-20
+http://221.226.4.10:85/tsfile/live/0130_1.m3u8?key=txiptv		2026-12-20
+http://221.226.4.10:85/tsfile/live/1015_1.m3u8?key=txiptv		2026-12-20
+http://106.53.99.30/tv/20250803.php?id=安徽卫视		2026-12-20
+http://106.53.99.30/tv/20250803.php?id=重庆卫视		2026-12-20
+http://106.53.99.30/tv/20250803.php?id=龙江卫视		2026-12-20
+http://106.53.99.30/tv/jzb.php?id=hljws		2026-12-20
+http://106.53.99.30/tv/jzb.php?id=cqws		2026-12-20
+http://106.53.99.30/tv/jzb.php?id=gzws		2026-12-20
+http://39.164.174.139:5000/nl.m3u8?id=HLJWSHD		2026-12-20
+http://39.134.67.108/PLTV/88888888/224/3221226030/1.m3u8		2026-12-20
+http://39.134.67.108/PLTV/88888888/224/3221226006/1.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225619/.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221226254/.m3u8		2026-12-20
+http://39.134.67.134/ottrrs.hl.chinamobile.com/hlj/yd/0/3221226327/.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221226421/.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221226465/.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221226445/.m3u8		2026-12-20
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225626/.m3u8		2026-12-20
+http://39.134.64.87:6610/PLTV/88888888/224/3221226546/index.m3u8?IASHttpSessionId=		2026-12-20
+http://39.134.64.87:6610/PLTV/88888888/224/3221226327/index.m3u8?IASHttpSessionId=		2026-12-20
+http://www.cdnstv.com:6398/hls/1125/index.m3u8		2026-12-20
+http://113.15.109.216:59901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://113.15.109.216:59901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://113.15.109.216:59901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://58.17.48.228:808/hls/43/index.m3u8		2026-12-20
+http://58.17.48.228:808/hls/49/index.m3u8		2026-12-20
+http://58.17.48.228:808/hls/56/index.m3u8		2026-12-20
+http://113.64.146.99:9901/hls/69/index.m3u8		2026-12-20
+http://113.64.146.99:9901/hls/74/index.m3u8		2026-12-20
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND		2026-12-20
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227016/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESb5Qr3NTpE2ZugIroKoyTw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND		2026-12-20
+https://tv.cry33.com/ys4k.php?id=8k		2026-12-20
+http://play-flive.ifeng.com/live/06OLEGEGM4G.m3u8		2026-12-20
+http://play-flive.ifeng.com/live/06OLEEWQKN4.m3u8		2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzcxNjA1JnV1aWQ9NWUxMDUzNGE5ZmY5NGQ1NWIyODk1MTcyZjBjZTE2YWMmcz0yNTYwZDRmMWZlZTNkODQyMTQ3MzE0ZWJlYmIwNjc2NSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8	640x360	2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzcxNjEzJnV1aWQ9NGQyY2Y0YzY2YWQ1NDIzMzgxYjFjZmM1Yjc5YTViM2Qmcz0zOGVhNzdhM2JiODRmNzM4ZTk3M2EyYzk1MGI0YWY5NiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8	640x360	2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzcxNjIxJnV1aWQ9M2ZiZGFkZWQyOTUyNDBiYzk1OTMzNTIzZjJiNWM2Nzcmcz04YjZlN2FlNjMxZjVlODkzOTJjMmMxNTY2OTlkOWQxOCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8	640x360	2026-12-20
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzc3MTYzMCZ1dWlkPTQ1ODcxMzEzMDVjOTRjMjE5ZDJkZGZmZTk4Yjg4YWU4JnM9N2Y1OTEzM2I2ZWE3NjJjMzMzZGE3NzhkNTdjOTc1MWImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8	640x360	2026-12-20
+http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc3NzE2NDcmdXVpZD01NTMzYTZkNjBiNjg0Y2JiYmUxZDRkMTgyZTgzMDA3MCZzPTQ3YTc5MmRkNDY1ZjVhYzFmMjBiMzJiMDhiMzM5Zjc0JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8	640x360	2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzcxNjU1JnV1aWQ9YTliYzkyNzBjMGE1NDM5Yzg2YWJmNzI0Y2FkYzk1MmImcz0yZjgwMDJjYzRmYjU5YzMwN2EzMWM3ODhiMThkOWEyMCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8	640x360	2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Nzc3MTY2MyZ1dWlkPWE2ZjZkMWY4MThjZjQ5NDA4NDRkMDk2Nzk1YWVhZWVhJnM9Yzk2NTJlNzVjMjM1NDI1YTNhYmZhODM5MGU1NDMzYzEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8	640x360	2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzcxNjcyJnV1aWQ9MDUxZDdhZTJiMDc3NGU2NWI5N2UyYmVhMGZlMmU3MDEmcz1mODc0ZDE2MWM4ZjNjZjZhMjhlYTI4NGQ5MmE0N2QwMyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8	640x360	2026-12-20
+http://39.135.135.14/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8		2026-12-20
+http://39.134.65.8/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8		2026-12-20
+http://39.134.65.78/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8		2026-12-20
+http://home.wwang.pw:35455/itv/1000000005000265026.m3u8?cdn=ystenlive		2026-12-20
+https://livestream-bt.nmtv.cn/nmtv/2314general.m3u8?txSecret=35f2dd39972cede5222c6bd2c0efe24b&txTime=77395680		2026-12-20
+http://home.wwang.pw:35455/itv/1000000002000031451.m3u8?cdn=ystenlive		2026-12-20
+http://148.135.93.213:81/live.php?id=内蒙古卫视		2026-12-20
+http://148.135.93.213:81/live.php?id=天津卫视		2026-12-20
+http://gxyd.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=2		2026-12-20
+http://goo.bkpcp.top/mg/xjws		2026-12-20
+http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225635/index.m3u8		2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=4351ea33a5dde372523deee9072e8a3d&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=e94aa283236c0862b075375795c1e28a&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=c571f0edbc074d426bde741a8a3429d9&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=06a194419f8ae49584a6e2eda9a91db6&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=6d35535b1c7d22a0964d44e12ee3e532&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=fb1af0abf39daa17ff39fb2e96a8f9b4&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=be667a012bc38e0291b46b2d442daa4f&wsTime=1797757405	1920x1080	2026-12-20
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=3a82233a5c59495c0eb13c4363b293df&wsTime=1797757405	1920x1080	2026-12-20
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=d16c43d41ecaa90c759f43b93be17ebb&wsTime=1797757405	1920x1080	2026-12-20
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=8d12b87e25f12bdc48b9861c34d05aba&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=54a187b8d20d988db9c6d13c9089fdaa&wsTime=1797757405	1920x1080	2026-12-20
+http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=bd654e09a4a5c07644b2b6f7e9763425&wsTime=1797757405	1920x1080	2026-12-20
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=sjdl		2026-12-20
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=nxss		2026-12-20
+http://38.75.136.137:98/gslb/dsdqpub/zgqx.m3u8?auth=testpub		2026-12-20
+http://38.75.136.137:98/gslb/dsdqpub/zxs.m3u8?auth=testpub		2026-12-20
+http://173.208.212.130:8181/720p/gdws.m3u8		2026-12-20
+http://192.187.124.34:81/live/dfws4k.m3u8		2026-12-20
+http://38.75.136.137:98/gslb/dsdqbv/nfws.m3u8?auth=test20251009		2026-12-20
+http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-20
+http://62.210.89.250:24696/?id=cead6f570d25591d		2026-12-20
+http://222.90.21.30:9901/hls/66/index.m3u8	1920x1080	2026-12-20
+http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-20
+http://123.207.224.130:123/jilin/jilin.php?id=ybws	960x540	2026-12-20
+http://stream2.jlntv.cn/jlyb/sd/live.m3u8	960x540	2026-12-20
+http://1.56.158.197:4022/rtp/229.58.190.108:5000		2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=20261220110508c6c5e3b5cbe64b44b4d3dede3bd64ec0&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261220110508&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=218.28.233.106&SecurityKey=20261220110508&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=41b309913a4663b6858e71088e58958b	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4ouhd/50/index.m3u8?msisdn=2026122010024506c15eedc0f24017ad154829b25208a2&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3a6b6f8d21a0579d74f52dcc59408faf	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4meihd/50/index.m3u8?msisdn=2026122010024569377b7be4b64b11aabd1210358bc534&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=62cdc12b401c8af01358e772a9b6c697	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=20261220100245ef352c04478648ef8682e29d66413391&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0ebc0f8019d9d2d88eb25f0b9a39ba74	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=20261220100246570380a4ac8c46c999c9b5eaf466d659&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ff865cb3f3bccb26e47a27c64765e889	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=202612201002460923c02fbfce431c900e133e52333972&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=efe7afd786d484ed5f42c57089cfcdd0	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=202612201002465f3679ee395246c2a3295dc442d6a490&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f006159c5c8a6bd6910f705f0fb98535	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=202612201002466c187eebd52b4d2b9a72ffc215071542&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8cc9df11de99da5a0b386285ab2fadb8	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=202612201002462638db93a859421fb42aedb928345715&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7507b53e64fe65bdcbd5dbab66052db1	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612201002468532513addaa4db59d85fc7bf6c18d1b&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261220100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261220100246&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=25cc0f576721ed349d7b8d2088fd35a1	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=20261220100247897ced4086c049549e34005aa39223cc&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ae82f1120e959900e1d6e03050c6c118	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/saishijingdian/600/index.m3u8?msisdn=2026122010024760d7d5bad4644da482d855ed06a4b5e1&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a70588689d78a195ecb88808030428ee	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/titanminglan/600/index.m3u8?msisdn=202612201002474b207485290447ed935358a79a3dca10&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5fe4373e674caa89b0d0edd130f52702	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/peoplecn/shdiaoyu/600/index.m3u8?msisdn=202612201002472f897fbcc6f242bbb3eeea7a1e529033&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2ad1e4982407dc2f2d87db9cc3494930	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxtyxx/50/20250804/index.m3u8?msisdn=202612201002475284e37d6f734ea5940915f0e774a536&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a9ff0defebce60014c4f3c2ef0f3fdea	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/lunbo/ouzhoubei/50/20240603/index.m3u8?msisdn=20261220100247b4b918d18a0c424389e805bc4365eb2b&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261220100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=218.28.233.106&SecurityKey=20261220100247&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3ae7c304769582fa4c0c677fbe756c9a	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmklcd/50/20251225/index.m3u8?msisdn=20261220100248d302700d0e9c472bb05bf73563aca349&mdspid=&spid=600603&netType=0&sid=5910022317&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=961930263&ParentNodeID=-99&assertID=5910022317&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5900006783&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3d969d8d9fdd9fb0ef9797ff51620b07	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=20261220100248ecc8b37bd2f045bc849a6cf4a3a10468&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=11751f6ac9d04ad49234a75a30fdf625	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=20261220120245fdfe924161e242afbb6b4e4d818e2583&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261220120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=218.28.233.106&SecurityKey=20261220120245&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4c6110effcbd17c1457828b5a2dfe44d	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zgnlws/50/20250804/index.m3u8?msisdn=202612201202458a4ada4075d04f42bcb0a1509e08414d&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261220120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=218.28.233.106&SecurityKey=20261220120245&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e1731d2201856509e4bb75641bc536ce	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/btws/50/20250804/index.m3u8?msisdn=20261220120245ae9c78e743414ca6b9f40fa292b132e2&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261220120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=218.28.233.106&SecurityKey=20261220120245&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a5b33b3470be4079d6eecb22940ab269	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=20261220120245f1ea517c5e22492eac40bd7012aa9a5a&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261220120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=218.28.233.106&SecurityKey=20261220120245&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c407e78ec7eaf2d6eca8e740150d7140	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=20261220120246be5132f8d73a4c94a9ea780733565e2c&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c18e3c2064a1aec07c7f8c3928e149bc	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dianshijuhd/600/index.m3u8?msisdn=20261220120246a1b4ee5802f642c9a994a6d3fb9b677b&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9c04e510013e76e5c4b0636d9f9e051e	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=20261220120246611717e2a4ea45d083f02f0fb8367376&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e7d98857478c7ce3abcd5b8976b2432e	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=20261220120246264d8c8fb01f48bf8709f37470570aea&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d3ba481c9c73e81289e46e2a56e1c6e1	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=202612201202468340a4f836724931b21e34397df3c4db&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=634ba8827490b4f83931a909aa5958cb	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=202612201202464e99baccf7d340eba6462253e8716337&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261220120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=218.28.233.106&SecurityKey=20261220120246&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ad5f43a18fe318ff935a9a8cdd36e51a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=20261220100249925ea931b5ca459b8c1d94f8690f707e&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261220100249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=218.28.233.106&SecurityKey=20261220100249&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c65a53988ab0cad46bf127c45656eb09	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=2026122012024758ff71020abf47f3bd614552ed941658&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=160b9abc8de0b91148604d0f50dff4c5	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=202612201202477ce8511e00d24b8bb2350ff554ad3be9&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=299e465665164230f5a75e0a73e6b2d5	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=20261220120247850f6e9f08704851afce332e8f400b51&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5cd3a27349b7d07558f1d3f167d6082c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=20261220120247a07f8bfca0bf43a3a75634fd96e3d18b&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e941750ee94ed2b979efa8f3f7c3085c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=20261220120247bc42d7786b36473eb90d69cb0e2d809b&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8cea38b0b0e34d0457b01d6a306e379b	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=202612201202471f967c2930e84170910ef674734432f4&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261220120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=218.28.233.106&SecurityKey=20261220120247&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a733703b57a3fcdccc7a6a52aa594a6a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ycxwzh/50/20250604/index.m3u8?msisdn=20261220120248900e62f3b789463d85e98488456642d6&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bea4809051fcf015fac6f1d02ef144fd	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=2026122012024846bd8dfc4b214dd49daf0b02bee41e88&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=38d3d4d7e8337b7b21964ede3c9b1e6c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=20261220120248a6b20d3521814f0b8f07dd2aaf43e29a&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=347d879c1bb0ec949a6bbd9d8d3f746d	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=202612201202482f82eed7599a4b11b13b96e9a85955ae&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7c426a3e9007b4f7552e7fd390b9e4e1	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=20261220120248e5732df6f7054769af273d38754c8593&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7727d336e1e5efec5aa06493a35e02a0	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=202612201202486488a8f136e34db3bfe0282333fc9e6b&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261220120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261220120248&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c034af470b029bda016f32e102a45a95	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=20261220120249ba3ce3d93ec748b7b5772949bc0f3c24&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3f021527d95f239ba978a92ac5db3914	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=20261220120249f08e8d5d7c194ff3bd1614ae433c63b2&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ed71da078e774d598e22c9000c44c530	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/yxxwzh/50/20250604/index.m3u8?msisdn=2026122012024963bcda7cf89b481aa175217d327d23aa&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=07f86c1f9146781390148d1340b1e3ae	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=20261220120249a6bbac658e354659b1a972915cd1715d&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ab6a0b0d45e520959ef5fa0816bc495d	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxylpd/50/20250804/index.m3u8?msisdn=20261220120249ada4d20ebd9b4f40a01d24c7fe7c4eb4&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0f63fc40d1c1b5f30bd7e977322f1e24	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxdsqc/50/20250804/index.m3u8?msisdn=20261220120249779eb84a9966468885f6427f410ff9d2&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=578533cf204ea142c48a8813930a857c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxqqpd/50/20250804/index.m3u8?msisdn=202612201202496042d9b1dd5a453ebab41cf6adeaf38c&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261220120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=218.28.233.106&SecurityKey=20261220120249&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=726f45a5cf1121a107d27ed45b5f0952	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=20261220120250aec17fee17a24a5cb66dc585ed1457f5&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5fae2a65905ffce0a0c2803404c02b7a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cftx/50/20250804/index.m3u8?msisdn=2026122012025028bf8ae4ebdd44ca9b63897cccb82ac1&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=795afd72e9890a2bba0a0fa77e8ef601	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=2026122012025013ec5857d90b4e48a714b90a0ffdc59b&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6d73c0ce9ca348eacc8c41470d951236	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnysj/50/20251225/index.m3u8?msisdn=2026122012025035285533ab804f399f9672720b133e92&mdspid=&spid=600697&netType=0&sid=5910022326&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067517&ParentNodeID=-99&assertID=5910022326&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5900006789&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5b8c5d47a01f4d79db21378221d46bf8	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnsh/50/20251225/index.m3u8?msisdn=20261220120250e0b36c7ab0ce4e498f72075adc154b77&mdspid=&spid=600697&netType=0&sid=5910022324&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045226&ParentNodeID=-99&assertID=5910022324&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5900006792&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=41839ac626e2c60e42a9c5467599aabe	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lngg/50/20251225/index.m3u8?msisdn=202612201202502d30f77f1f994e778062420bf92ecaf6&mdspid=&spid=600697&netType=0&sid=5910022323&pid=2028597139&timestamp=20261220120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045223&ParentNodeID=-99&assertID=5910022323&client_ip=218.28.233.106&SecurityKey=20261220120250&promotionId=&mvid=5900006791&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ce021882943e02f70227cc00d0ea703e	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lntyxx/50/20251225/index.m3u8?msisdn=2026122012025177c640035d0242b4aefd470fad1391c9&mdspid=&spid=600697&netType=0&sid=5910022329&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067526&ParentNodeID=-99&assertID=5910022329&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5900006790&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e7714ca17f198f27e673b91d543944b9	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxwl/50/20251225/index.m3u8?msisdn=202612201202511d054ed63fe143a38b9cd424b14bf902&mdspid=&spid=600697&netType=0&sid=5910022328&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067523&ParentNodeID=-99&assertID=5910022328&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5900006788&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a0efe047aaf12306b168c0746af77808	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/szxwzh/50/20250604/index.m3u8?msisdn=2026122012025114f93387b3bd4827982fceb39841f25a&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0d3c0e3483f4874ff91724a1cd893edd	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlshpd/50/20261014/index.m3u8?msisdn=20261220120251895decd759ff4a0b9b7c7b1f55202d36&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7d43f84ed1556948b9454528b2a68c50	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlzywhpd/50/20261014/index.m3u8?msisdn=20261220120251bc6f1343ee5d49f489d1ca1cadd0cb12&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=48798c03883f161ac30abb8d84b4c76a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlxcpd/50/20261014/index.m3u8?msisdn=2026122012025136272acd172a44bda22567026f364d2c&mdspid=&spid=600572&netType=0&sid=5910022521&pid=2028597139&timestamp=20261220120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553176&ParentNodeID=-99&assertID=5910022521&client_ip=218.28.233.106&SecurityKey=20261220120251&promotionId=&mvid=5900006891&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=139a91f255aa517271d6b1648504df98	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlyspd/50/20261014/index.m3u8?msisdn=20261220120252775a4f5db0f34db294816e38f9653507&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261220120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=218.28.233.106&SecurityKey=20261220120252&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=635a71c07f7458ff597b5e892fee9870	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jldspd/50/20261014/index.m3u8?msisdn=202612201202529af7ef2154844fd4921d9f122e2f8ee6&mdspid=&spid=600572&netType=0&sid=5910022523&pid=2028597139&timestamp=20261220120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553190&ParentNodeID=-99&assertID=5910022523&client_ip=218.28.233.106&SecurityKey=20261220120252&promotionId=&mvid=5900006889&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ab74cb36c3d0267b1c2f1527d43c2d3c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002413/50/20210706/index.m3u8?msisdn=2026122012025295b8cc64217547d599fde64f74bcd707&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261220120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=218.28.233.106&SecurityKey=20261220120252&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8ec0fad8b2a03b2ce9a4729c9bfcef5f	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/virtuallive/5100180869/75/index.m3u8?msisdn=202612201115399f771d9732cb4177a1702c068742177a&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261220111539&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=218.28.233.106&SecurityKey=20261220111539&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=569dd8dc9ab1cddaa23c57061f6a6538	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd-virtuallive5100030975-75/index.m3u8?msisdn=202612201202528cea2daea01744b1af9ca0a8e7baa921&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261220120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=218.28.233.106&SecurityKey=20261220120252&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bacf5caba852574d0b8e54f85eadb622	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/chcymdy/50/20250415/index.m3u8?msisdn=2026122012025227377d9a21964d9ca2c3dd0031ca3c59&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261220120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=218.28.233.106&SecurityKey=20261220120252&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=44ae0b3c8159fc511203bd6a58e3c924	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002411/50/20210706/index.m3u8?msisdn=202612201202535ff98b6c8bc34bc98d7654409556a702&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b01d1b35ab9961cf31218e34d19f101c	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=20261220120253b32bdfa65e074c738138f3631a924f36&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=52b9d1b3de15e338bd66cfe48256376a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv1/50/20240709/index.m3u8?msisdn=20261220120253e2531e39517e43769270b83f411f2f02&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ef55ec1e107aa387edcd4ecb85bf9959	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=20261220120253b3051b2f49764a088e12c63c41912b54&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b32b6fb2f718a6a6d706c6d212585815	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=20261220120253749c5108714049d08827cbb5cfc5a1d7&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9e8176b665141a94e7a826de58b9f8ef	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=20261220120253d5e0402d95eb43169039b4fb1dd357fa&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c1851b9daa6d950c1d9487f83a5ca0cb	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmxdm/50/20251225/index.m3u8?msisdn=202612201202532f10079cc7494b4ba9cb17a7fba0b981&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261220120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=218.28.233.106&SecurityKey=20261220120253&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9ba4cdfb014f966e1c845766bcfc45a7	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/ws_x/2018/xiongmao/HD/1000/index.m3u8?msisdn=2026122012025441c991cad0d040e3b435394803d72468&mdspid=&spid=699004&netType=0&sid=2202634723&pid=2028597139&timestamp=20261220120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609158151&ParentNodeID=-99&assertID=2202634723&client_ip=218.28.233.106&SecurityKey=20261220120254&promotionId=&mvid=2202634723&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d8eb2f6f3dc12c1356be47ac4e1ea0b3	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao01/1000/index.m3u8?msisdn=202612201202549bea9af6ee074273ad3a92d6e6aa8bea&mdspid=&spid=699004&netType=0&sid=2200200699&pid=2028597139&timestamp=20261220120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933610&ParentNodeID=-99&assertID=2200200699&client_ip=218.28.233.106&SecurityKey=20261220120254&promotionId=&mvid=2200200699&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9551f7db89371baf49c06bf45e37a2ea	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao02/1000/index.m3u8?msisdn=20261220120254ea578c8050a34cd0915b9e34462a41e4&mdspid=&spid=699004&netType=0&sid=2200200717&pid=2028597139&timestamp=20261220120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933640&ParentNodeID=-99&assertID=2200200717&client_ip=218.28.233.106&SecurityKey=20261220120254&promotionId=&mvid=2200200717&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0639b11e2f24d68a8d624ac2159c8982	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao03/1000/index.m3u8?msisdn=202612201202542fc24ce9f85840bdb8948987e8d21e94&mdspid=&spid=699004&netType=0&sid=2200200738&pid=2028597139&timestamp=20261220120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934619&ParentNodeID=-99&assertID=2200200738&client_ip=218.28.233.106&SecurityKey=20261220120254&promotionId=&mvid=2200200738&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ed8db689919482c3982644042f5b5814	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao04/1000/index.m3u8?msisdn=202612201202543152ef66ae204d04a9db48f6597fba3b&mdspid=&spid=699004&netType=0&sid=2200200771&pid=2028597139&timestamp=20261220120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934721&ParentNodeID=-99&assertID=2200200771&client_ip=218.28.233.106&SecurityKey=20261220120254&promotionId=&mvid=2200200771&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8f97ac9625f9e77e900e1653529f177c	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao05/1000/index.m3u8?msisdn=202612201202551b9689e780944aa680675869685cab43&mdspid=&spid=699004&netType=0&sid=2200200791&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935104&ParentNodeID=-99&assertID=2200200791&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200200791&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6c99be1113b4b037a13479b2b5666eb9	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao06/1000/index.m3u8?msisdn=202612201202555f0ac7e97f8342638bdb1229f22990dc&mdspid=&spid=699004&netType=0&sid=2200200817&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935797&ParentNodeID=-99&assertID=2200200817&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200200817&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ab25a4978562cf9e81a087f2bb2c83cd	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao07/1000/index.m3u8?msisdn=202612201202550e56162209084752a864ec44500ff4cf&mdspid=&spid=699004&netType=0&sid=2200192831&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169286&ParentNodeID=-99&assertID=2200192831&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200192831&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d6521edd87ae320ebab896549d338271	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao08/1000/index.m3u8?msisdn=20261220120255dad03d6d863b4466a16e9898a68cad55&mdspid=&spid=699004&netType=0&sid=2200192881&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169287&ParentNodeID=-99&assertID=2200192881&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200192881&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0d1148efbb86de0df134d22183224cd4	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao09/1000/index.m3u8?msisdn=2026122012025547bb24215a6944d7b8d4f4383ad2777c&mdspid=&spid=699004&netType=0&sid=2200192899&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169226&ParentNodeID=-99&assertID=2200192899&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200192899&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6fa96197789a84ae5532409b873bc421	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao10/1000/index.m3u8?msisdn=2026122012025574dd0af2849a428798df8e7f732dc336&mdspid=&spid=699004&netType=0&sid=2200192937&pid=2028597139&timestamp=20261220120255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169285&ParentNodeID=-99&assertID=2200192937&client_ip=218.28.233.106&SecurityKey=20261220120255&promotionId=&mvid=2200192937&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b884ebff08fcea0d223a5e238b564ed3	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/zuiqiangzongyi/600/index.m3u8?msisdn=20261220120256bd58014eb4de405fb33367f1e8e2ffef&mdspid=&spid=699004&netType=0&sid=5500315654&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942228&ParentNodeID=-99&assertID=5500315654&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5101034202&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=193d775e5ce48ff23a8dd0f5ab73248a	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=2026122012025696605cb2018540f58218fc0ef27cc362&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b178af4261bd66f1c51860682c2c00f0	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/jingdiandonghua/600/index.m3u8?msisdn=2026122012025658f7156880704e71b97904be07810116&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4f096e91cda8b5ed4cba03e952b558c7	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002409/50/20210706/index.m3u8?msisdn=202612201202562d3fa4c5e00d4db991b5a072623464c4&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=01adebe9197e1f6a7e9478d3895d7be1	852x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zhtc/50/20251103/index.m3u8?msisdn=202612201202563a267d509acc4debb89edfac62af6305&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a3f4da4f0b5e64bc7ca0d9fd1cafff03	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hqly/50/20250915/index.m3u8?msisdn=20261220120256ac88e2db8d0a457292e365eabe03bad0&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=483ca7f29f2227bc3a71f8a0b5fd9702	854x480	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmc/50/20251225/index.m3u8?msisdn=202612201202563b906790dd724ae6aab95f50c760dcad&mdspid=&spid=600697&netType=0&sid=5910022344&pid=2028597139&timestamp=20261220120256&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=961930369&ParentNodeID=-99&assertID=5910022344&client_ip=218.28.233.106&SecurityKey=20261220120256&promotionId=&mvid=5900006785&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8dba46a904ce2815599db87e0f637446	854x480	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9817716	1280x720	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9817729	1280x720	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9286868	960x540	2026-12-20
+https://lunbo.ottiptv.cc/douyu/425809	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9018297	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/85894	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/3186217	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/3928	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/20415	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/5522351	1280x720	2026-12-20
+https://lunbo.ottiptv.cc/douyu/3637778	852x480	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9220456	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/122402	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/1226741	1920x1080	2026-12-20
+https://lunbo.ottiptv.cc/douyu/9837104	1920x1080	2026-12-20
+mitv://generationnexxxt.com:19806/ab40a3bbbef244a1b4c8c0f841f0561f		2026-12-20
+http://11.xmyxc.cn/api/php/yy.php?id=1382745096		2026-12-20
+P2p://generationnexxxt.com:19806/1b4ebad47ed94c6291646a4a5d1ff3b6		2026-12-20
+mitv://147.135.39.171:9906/657c8f9400023bf0a955b8853ca47814		2026-12-20
+mitv://147.135.39.171:9906/659ad8a2000d34621fa351dc7e476ef7		2026-12-20
+http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010003/1.m3u8		2026-12-20
+http://218.13.170.98:9901/tsfile/live/0115_1.m3u8	720x576	2026-12-20
+http://iptv.huuc.edu.cn/hls/cgtnhd.m3u8		2026-12-20
+http://159.75.85.63:8765/telegram@feiyangdigital-feicui.m3u8		2026-12-20
+http://23.237.10.66:16106/zhiboyuandakaTV/tvbjade7367895023.m3u8		2026-12-20
+http://50.7.168.234:8278/jade_twn/playlist.m3u8?tid=m51e8c5582227&ct=18336&tsum=d0987332bec9b0fecc98b9b9ff3ddeac		2026-12-20
+https://cdn.hklive.tv/xxxx/81/index.m3u8		2026-12-20
+http://198.16.64.10:8278/phoenixtv_hd/playlist.m3u8?tid=MF6F2163882521638825&ct=19249&tsum=2375037c2689c4190d14c8a52bc35c83		2026-12-20
+http://111.59.189.40:8445/tsfile/live/1020_1.m3u8		2026-12-20
+http://play-live.ifeng.com/live/06OLEGEGM4G.m3u8		2026-12-20
+http://play-live.ifeng.com/live/06OLEEWQKN4.m3u8		2026-12-20
+http://1b6467f415.iok.la:9952/tsfile/live/1015_1.m3u8		2026-12-20
+http://nsszds.f3322.net:808/hls/1/index.m3u8		2026-12-20
+http://183.237.246.14:9952/tsfile/live/1013_1.m3u8		2026-12-20
+http://183.237.246.14:9952/tsfile/live/1010_1.m3u8		2026-12-20
+http://183.237.246.14:9952/tsfile/live/1012_1.m3u8		2026-12-20
+http://23.237.104.106:8080/USA_ACCN/index.m3u8	1280x720	2026-12-20
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8	1920x1080	2026-12-20
+https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8	1280x720	2026-12-20
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8	1920x1080	2026-12-20
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9		2026-12-20
+http://212.5.144.156:8080/espn/index.m3u8		2026-12-20
+http://168.228.194.242:48002/play/a0of/index.m3u8		2026-12-20
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8		2026-12-20
+https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8	768x432	2026-12-20
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8	1280x720	2026-12-20
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8	1920x1080	2026-12-20
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8		2026-12-20
+http://168.196.127.137:6001/play/a0a9/index.m3u8		2026-12-20
+https://tvsen5.aynaott.com/willowhd/index.m3u8		2026-12-20
+https://world.lls.pbs.org/index_720p.m3u8		2026-12-20
+rtp://239.3.1.189:8000		2026-12-20
+rtp://239.3.1.106:8001		2026-12-20
+rtp://239.3.1.93:4120		2026-12-20
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8		2026-12-20
+http://[2409:8087:1a0b:df::4008]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225653/index.m3u8		2026-12-20
+http://58.248.112.205:8006/GD_CUCC/G_SANSHA-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHVaHhm7EfB24tSDTA%2B4ZUJz1BWtWU81eWqPvN0PhI2pD&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b		2026-12-20
+https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/240160716008.mp4	1280x720	2026-12-20
+http://171.38.148.188:9003/hls/112/index.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan-1.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan-2.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan-4.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan-5.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan-6.m3u8		2026-12-20
+https://t.freetv.fun/live/chcjia-ting-ying-yuan.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-5.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-2.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-6.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-4.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-1.m3u8		2026-12-20
+https://stream1.freetv.fun/chcjia-ting-ying-yuan-9.ctv		2026-12-20
+http://171.38.148.188:9003/hls/100/index.m3u8		2026-12-20
+http://27.39.122.2:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://t.freetv.fun/live/chcdong-zuo-dian-ying-1.m3u8		2026-12-20
+https://t.freetv.fun/live/chcdong-zuo-dian-ying-10.m3u8		2026-12-20
+http://42.94.210.16:7788/952383261		2026-12-20
+http://110.154.192.81:7788/952383261		2026-12-20
+http://116.236.204.18:1234/952383261		2026-12-20
+http://223.247.25.235:1234/952383261		2026-12-20
+http://27.12.12.101:1234/952383261		2026-12-20
+http://43.251.226.89:8080/play/39.m3u8		2026-12-20
+http://43.251.226.89:8080/play/51.m3u8		2026-12-20
+http://43.251.226.89:8080/play/56.m3u8		2026-12-20
+http://218.206.193.218:8888/hls/67/index.m3u8		2026-12-20
+https://stream1.freetv.fun/08e5440bb83a804440e341ae792cffc38d6844b04d5a2c7a4fc5ee04a6fe6bc6.m3u8		2026-12-20
+https://ed6e-f4b7-af48-6d55.kylintv.tv/live/tvs_iphone.m3u8		2026-12-20
+http://222.134.19.49:8090/608917627		2026-12-20
+https://live.chinacert.cftest5.cn/cnmg/live/608917627		2026-12-20
+http://111.228.4.117:6789/migu720p.php?id=608917627		2026-12-20
+http://36.136.38.87:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://111.76.19.197:1234/608917627		2026-12-20
+http://113.120.243.10:7788/608917627		2026-12-20
+http://183.237.95.108:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+https://stream1.freetv.fun/9e44565ab6186689007a295d8b94b2a970fafde637068b0e3837e5f84689a8f3.m3u8		2026-12-20
+https://hkstv.tv/api/m3u8-proxy?url=http%3A%2F%2Fwebcast.hkstv.tv%2Flivestream%2Fmutfysrq%2Fplaylist.m3u8		2026-12-20
+http://bztv.tvbus.cc:8081/cdnlive/ssws.m3u8		2026-12-20
+http://222.134.19.49:8090/961023778		2026-12-20
+https://live.chinacert.cftest5.cn/cnmg/live/961023778		2026-12-20
+http://42.94.210.22:7788/961023778		2026-12-20
+http://60.168.105.165:5008/961023778		2026-12-20
+http://113.120.243.10:7788/961023778		2026-12-20
+http://116.52.173.67:1234/961023778		2026-12-20
+http://111.76.19.197:1234/961023778		2026-12-20
+http://beishan008.asuscomm.com:8889/bysid/1.m3u8		2026-12-20
+http://45.192.97.170:8880/play/1215.m3u8		2026-12-20
+http://218.206.193.218:8888/hls/66/index.m3u8		2026-12-20
+http://zmgd.zyrnet.com:8888/hls/110/index.m3u8		2026-12-20
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=114695		2026-12-20
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=156407		2026-12-20
+http://zmgd.zyrnet.com:8888/hls/109/index.m3u8		2026-12-20
+http://173.208.234.146/live/fhxg.m3u8		2026-12-20
+http://173.208.234.146/live/fhzx.m3u8		2026-12-20
+http://112.99.195.122:65000/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://218.13.170.98:9901/tsfile/live/1021_1.m3u8	720x576	2026-12-20
+https://stream1.freetv.fun/dcbc7525aff33fe5ac2363981c8fc101d4f0d9d7cd0796427ac956214b9230a4.m3u8		2026-12-20
+http://111.59.139.82:11888/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-shao-er-1.m3u8		2026-12-20
+https://t.freetv.fun/live/zhe-jiang-shao-er-1.m3u8		2026-12-20
+https://stream1.freetv.fun/ha-ha-xuan-dong-1.m3u8		2026-12-20
+http://42.94.210.22:7788/626064703		2026-12-20
+http://113.120.243.10:7788/626064703		2026-12-20
+http://175.0.69.253:9002/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://60.168.105.165:5008/626064703		2026-12-20
+https://stream1.freetv.fun/9a50e666912cb82bd584eb50bb030b7f654275ed05a586ef3c63ac39789df94b.m3u8		2026-12-20
+https://stream1.freetv.fun/4073fb5ec1ec48f010e1db882aeb63ddc7104c56c5c729c4d08e932d585591a8.m3u8		2026-12-20
+http://116.52.173.67:1234/626064703		2026-12-20
+http://111.76.19.197:1234/626064703		2026-12-20
+http://222.134.19.49:8090/626064703		2026-12-20
+https://t.freetv.fun/live/jin-ying-qia-tong-5.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-qia-tong-3.m3u8		2026-12-20
+http://27.39.122.2:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/d66327025d5a2448b6097ce39c1de75d1f9693468932b522bd7dcc31533135f1.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-qia-tong-4.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-qia-tong-5.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-qia-tong-4.ctv		2026-12-20
+https://t.freetv.fun/live/jin-ying-qia-tong-4.m3u8		2026-12-20
+http://116.128.243.121:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://171.38.148.188:9003/hls/50/index.m3u8		2026-12-20
+https://stream1.freetv.fun/1b907bbf4760e673ec9ab89e2327cd1d9e5df04ca6ef35a6fb07f5b6757f4791.m3u8		2026-12-20
+http://218.206.193.218:8888/hls/37/index.m3u8		2026-12-20
+https://stream1.freetv.fun/10c162a19187277452e11fbe6cc81e691467a45e9aaa62427d2ba9ed3d5254b9.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-qia-tong-9.ctv		2026-12-20
+https://ed6e-f4b7-af48-6d55.kylintv.tv/live/jykt_iphone.m3u8		2026-12-20
+https://stream1.freetv.fun/f563b977599985b4eecdad9c802930fc79a2adbd22b40712ec657cba6adc5fcf.m3u8		2026-12-20
+http://113.120.243.10:7788/614952364		2026-12-20
+http://116.52.173.67:1234/614952364		2026-12-20
+http://42.94.210.22:7788/614952364		2026-12-20
+http://111.76.19.197:1234/614952364		2026-12-20
+https://stream1.freetv.fun/jia-jia-qia-tong-2.ctv		2026-12-20
+https://live.chinacert.cftest5.cn/cnmg/live/614952364		2026-12-20
+http://60.168.105.165:5008/614952364		2026-12-20
+http://139.214.181.142:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://183.237.95.108:9901/tsfile/live/1104_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+https://t.freetv.fun/live/dong-man-xiu-chang-1.m3u8		2026-12-20
+https://stream1.freetv.fun/7e65432fb94551c8a7abf4afa8996c11471807bf9cf6ec1a3e49a2c25b2c1f58.m3u8		2026-12-20
+https://stream1.freetv.fun/dong-man-xiu-chang-1.ctv		2026-12-20
+https://stream1.freetv.fun/116b072fce86ad7fb72e6cb782fc5e85b72e4bae044922c23b702e6aa5a3adb8.m3u8		2026-12-20
+http://139.214.181.174:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/9f120845043130d2f249edcd09bb0a6de8d10054063288989272dfa7879b9228.m3u8		2026-12-20
+http://27.12.12.101:1234/626064703		2026-12-20
+http://8.135.27.147:1234/626064703		2026-12-20
+http://116.236.204.18:1234/626064703		2026-12-20
+http://116.52.173.151:1234/626064703		2026-12-20
+http://110.154.192.81:7788/626064703		2026-12-20
+http://223.247.25.235:1234/626064703		2026-12-20
+https://live.chinacert.cftest5.cn/cnmg/live/626064703		2026-12-20
+http://42.94.210.16:7788/626064703		2026-12-20
+https://stream1.freetv.fun/jia-jia-qia-tong-1.m3u8		2026-12-20
+http://223.247.25.235:1234/614952364		2026-12-20
+http://27.12.12.101:1234/614952364		2026-12-20
+http://116.236.204.18:1234/614952364		2026-12-20
+http://116.52.173.151:1234/614952364		2026-12-20
+http://110.154.192.81:7788/614952364		2026-12-20
+http://42.94.210.16:7788/614952364		2026-12-20
+http://8.135.27.147:1234/614952364		2026-12-20
+http://113.9.214.47:9003/hls/57/index.m3u8		2026-12-20
+https://stream1.freetv.fun/3db4e163a68d0e426d82c41072c03763ff9708ec882448590e3096d87f073067.m3u8		2026-12-20
+https://t.freetv.fun/live/dong-man-xiu-chang.m3u8		2026-12-20
+https://t.freetv.fun/live/dong-man-xiu-chang-4.m3u8		2026-12-20
+http://61.161.61.119:9004/hls/84/index.m3u8		2026-12-20
+http://60.13.52.236:65500/newlive/live/hls/22/live.m3u8	720x576	2026-12-20
+http://173.208.212.130:8181/720p/szws.m3u8		2026-12-20
+http://38.75.136.137:98/gslb/dsdqpub/gdws4k.m3u8?auth=testpub	1280x720	2026-12-20
+http://sagrad.org:8181/3m1080p/gdwshd.m3u8		2026-12-20
+http://204.12.221.218:8181/3m1080p/btv3.m3u8		2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDEzJnV1aWQ9MzkyZDllYjBhNzVkNDExYzhiOTJlMDA0NjZjNmMxOTMmcz05NjllNjBkMWVkOGQ1Njc5YTEyMTg2NTEwNGExMWRkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-10.m3u8		2026-12-20
+http://156.238.253.62:5555/tvbox/公众号好享生活小助手/湖南.php?id=hnds		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-3.m3u8		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-gao-qing-3.m3u8		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-14.m3u8		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-11.m3u8		2026-12-20
+https://stream1.freetv.fun/hu-nan-du-shi-6.m3u8		2026-12-20
+http://110.53.218.182:9902/tsfile/live/1004_1.m3u8		2026-12-20
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzc0NjQyOSZ1dWlkPTY5OTEyMzZhMmMwZDRjYTZhODI1MmI1NGU1YzJlODgzJnM9NTVlZmI4Y2FmNzRkOGM5ZjFjZDQ3NDMyNmRmOTBiOTkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+http://156.238.253.62:5555/tvbox/公众号好享生活小助手/湖南.php?id=hnjs		2026-12-20
+http://www.peanutbar.cn:8099/tsfile/live/1004_1.m3u8?key=txiptv		2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Nzc0NjQ2MiZ1dWlkPTA1ZWQ1ODRhMTM2MDRhZDBhNDA3ZDk2Nzk5NWUxMWJlJnM9YjdhNzc1YjNlZTMzOGM5YzFmYTQ0MWQ1MDA1NmNhYjkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzc0NjQwNCZ1dWlkPWI5Yjk5Mjc3NzExNjQxNDFiMmEyYzNhYmRjZTUwNGM3JnM9ODI4OGZlNTMwYjRjYTVhMTNkM2E3YzU5OTg1NTIwMzAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzcyNDgwNCZ1dWlkPWU1ODM4NzgwNDZjNDRjM2RhZGNkYmQ1NTc2ZTk3NzAyJnM9NTlhMjk4NmUzOTg2MTkxN2FkOGEwMmFjOTUzNWZlNDYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+http://156.238.253.62:5555/tvbox/公众号好享生活小助手/湖南.php?id=hnyl		2026-12-20
+http://116.128.242.83:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/hu-nan-yu-le-6.m3u8		2026-12-20
+https://stream1.freetv.fun/hu-nan-yu-le-15.m3u8		2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDIxJnV1aWQ9NGEyNDI4MDBkNTY4NGUyOTlkODY4MGIxZDM2ZWI0ZjAmcz02YzIwNWUxMzUwZjU5NWIwMTI1OGI3ZWEzOTE2MzFlMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA		2026-12-20
+http://www.peanutbar.cn:8099/tsfile/live/1000_1.m3u8?key=txiptv		2026-12-20
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDU0JnV1aWQ9NGU2MTdjYzA0NzlkNGM3Yjg5YmRhODBiNjE3MTA2ZTkmcz02YTU5ZDY3ZTIyODgxMGZjMTIxN2E2MjdiNzUyMzZiOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-30.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-24.ctv		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-14.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-37.m3u8		2026-12-20
+http://36.105.100.208:35455/itv/5000000011000031203.m3u8?cdn=bestzb		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-24.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-41.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-4.m3u8		2026-12-20
+https://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzc0NjQzOCZ1dWlkPWU5ZGU4MGM4Yjk4MjRjODFhYmI3ZTIyM2RlZDVjMzNmJnM9MWJlN2NjZTkxNzAwNGE4ZWRiYzQ0ZmNjOGU3YmNjMGUmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-5.ctv		2026-12-20
+http://120.238.84.45:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-44.m3u8		2026-12-20
+http://e1.woc.iiiya.cn:8888/rtp/239.61.3.7:9560		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-28.ctv		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-2.ctv		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-26.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-2.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-32.ctv		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-8.m3u8		2026-12-20
+http://wouu.net:9977/udp/239.93.0.130:5140		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-13.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-gao-qing-3.m3u8		2026-12-20
+https://stream1.freetv.fun/jin-ying-ji-shi-16.m3u8		2026-12-20
+http://123.112.210.241:4022/rtp/239.3.1.58:8156	1920x1080	2026-12-20
+http://114.254.90.217:4022/rtp/239.3.1.58:8156	1920x1080	2026-12-20
+http://27.223.9.202:4001/rtp/239.253.254.103:8000	1920x1080	2026-12-20
+http://124.64.217.222:8686/rtp/239.3.1.58:8156	1920x1080	2026-12-20
+http://180.154.73.87:58888/rtp/233.18.204.104:5140	1920x1080	2026-12-20
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzc0NjQ3MCZ1dWlkPTBjYmRlY2U4OWI4YTQyMzg4OTBmZTRlM2RhNzFhYmU3JnM9ODBlZTIxNzUyMmQ4ZGQ5NmRiNzU2MTQyZDM5OTgxZjcmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA		2026-12-20
+http://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691	1920x1080	2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-7.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-23.ctv		2026-12-20
+http://183.237.95.108:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-8.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-20.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-18.ctv		2026-12-20
+https://tv.ygo233.top/relay/gdtv-45.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-4.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-25.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-2.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-21.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-6.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-27.ctv		2026-12-20
+http://121.11.160.7:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/yan-dong-xin-wen-5.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-2.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-26.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-40.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-1.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-4.ctv		2026-12-20
+http://183.237.95.108:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+http://mg.hmysapp.cn:177/gdtv/gdtv.php?id=48		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-17.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-39.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-31.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-10.ctv		2026-12-20
+http://120.77.205.62:8087/rtp/239.77.0.225:5146		2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-23.ctv		2026-12-20
+http://125.89.163.44:8888/udp/239.77.0.225:5146	1920x1080	2026-12-20
+https://stream1.freetv.fun/yan-dong-min-sheng-13.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-zhu-jiang-11.ctv		2026-12-20
+https://stream1.freetv.fun/yan-dong-zhu-jiang-7.m3u8		2026-12-20
+http://120.77.205.62:8087/rtp/239.77.0.1:5146		2026-12-20
+https://stream1.freetv.fun/yan-zhou-ying-shi-24.ctv		2026-12-20
+http://tencentplaybusiness.gztv.com/live/yingshi.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-xin-wen-6.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-xin-wen-12.ctv		2026-12-20
+http://qjrhc.jydjd.top:2911/udp/224.1.100.37:11111		2026-12-20
+https://stream1.freetv.fun/yan-zhou-xin-wen-18.ctv		2026-12-20
+http://nn.7x9d.cn/地方台8563/gsw.php?id=gzjs		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-20.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-18.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-24.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-10.m3u8		2026-12-20
+http://119.32.12.17:2901/udp/224.1.100.105:11111		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-36.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-3.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-16.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-28.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-35.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-5.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-7.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-7.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-30.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-1.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-8.m3u8		2026-12-20
+http://119.32.12.32:2901/udp/224.1.100.105:11111		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-6.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-9.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-6.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-3.ctv		2026-12-20
+http://125.89.163.44:8888/udp/239.253.43.75:5146		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-14.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-29.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-11.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-jing-sai-19.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-22.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-6.m3u8		2026-12-20
+http://119.32.12.32:2901/udp/224.1.100.36:11111		2026-12-20
+http://120.77.205.62:8087/rtp/239.253.43.71:5146		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-1.m3u8		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-4.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-21.ctv		2026-12-20
+https://stream1.freetv.fun/yan-zhou-zong-he-24.ctv		2026-12-20
+http://qjrhc.jydjd.top:2911/udp/224.1.100.36:11111		2026-12-20
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?	1920x1080	2026-12-20
+https://stream1.freetv.fun/zhe-jiang-xin-wen-2.m3u8		2026-12-20
+https://stream1.freetv.fun/7fa07158e038a9bae3747a0cb9f8e8ff1aaba32669d28d99a498716f16569c1d.m3u8		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-xin-wen-3.m3u8		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-xin-wen-7.m3u8		2026-12-20
+https://ali-xwl.cztv.com/live/hangzhouds.m3u8	1920x1080	2026-12-20
+http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269818.ts		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-guo-ji-11.m3u8		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-guo-ji-9.m3u8		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-guo-ji-8.m3u8		2026-12-20
+http://play-qk.wzrb.com.cn/live/1728463192330572.m3u8?auth_key=2044351793-fa66d1d33e3d426ca3dccb94845595d7-0-4bc36ce83dfac0c77ddd501ffe397bcc	1280x720	2026-12-20
+https://stream1.freetv.fun/zhe-jiang-min-sheng-4.m3u8		2026-12-20
+https://stream1.freetv.fun/zhe-jiang-min-sheng-xiu-xian-2.ctv		2026-12-20
+http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&tpid=1708007815	1280x720	2026-12-20
+http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251	720x480	2026-12-20
+http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV	1920x1080	2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=20261220080255bf4950c4dfa546dd82f47183646196b0&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261220080255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=218.28.233.106&SecurityKey=20261220080255&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cbeca0ab8f36945df3de0055e9e2683a	854x480	2026-12-20
+http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0	720x576	2026-12-20
+http://111.14.181.15:9901/tsfile/live/1022_1.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-10.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-24.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-12.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-15.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-22.m3u8		2026-12-20
+http://221.2.148.205:8154/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://61.156.228.12:8154/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://123.129.70.178:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-25.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-1.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-26.m3u8		2026-12-20
+http://123.130.84.106:8154/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-18.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-13.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-23.m3u8		2026-12-20
+http://123.132.233.194:352/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-16.m3u8		2026-12-20
+https://stream1.freetv.fun/shan-dong-ti-yu-11.m3u8		2026-12-20
+http://223.78.65.165:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+https://lmt.binzhouw.com:8443/live/909446c1cd66.m3u8		2026-12-20
+https://stream1.freetv.fun/ipv6-xin-wen-zong-he-10.m3u8		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0610&tk=b53028476470		2026-12-20
+https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-8.m3u8		2026-12-20
+https://stream1.freetv.fun/xin-wen-zong-he-14.m3u8		2026-12-20
+https://cm-live.ntjoy.com/live/4f1.m3u8		2026-12-20
+https://stream1.freetv.fun/xin-wen-zong-he-3.m3u8		2026-12-20
+https://live.pzhkai.com/xwzhtl/sd/live.m3u8		2026-12-20
+https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-12.m3u8		2026-12-20
+https://stream1.freetv.fun/xin-wen-zong-he-13.m3u8		2026-12-20
+https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-1.m3u8		2026-12-20
+https://stream1.freetv.fun/ipv6-shang-hai-xin-wen-zong-he-3.m3u8		2026-12-20
+http://223.247.25.235:1234/651632657		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2441&tk=e640d0a1bf70		2026-12-20
+http://116.52.173.151:1234/651632657		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5014&tk=a0c4f6cfaba3		2026-12-20
+https://stream1.freetv.fun/xin-wen-zong-he-11.ctv		2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=20261220080245590bd18f09114f6abf06733d2094287e&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261220080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261220080245&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cdeaaf6df3650fc5cf53fd3f695ef42f	854x480	2026-12-20
+http://180.165.12.42:50001/tsfile/live/0001_18.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-20
+https://www.freetv.top/migu/608780988.m3u8?migutoken=62e21890acbd9928d0be0b4eae9f5e32e1879604b785ee7ce8751d5001a9ff431d7714025aa03d48a2b190ff214e5115dcb6ba455c3d26b1db0f5b3cb49c5967429ff3b1fe8e96e87cc6146543		2026-12-20
+https://live.chinacert.cftest5.cn/cnmg/live/608780988		2026-12-20
+http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=202612200802457febe82a2b2d4b368cdf69aa80c44445&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261220080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=218.28.233.106&SecurityKey=20261220080245&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=dfafaa153dc9924d6d1ee426c22296a8	854x480	2026-12-20
+https://stream1.freetv.fun/ipv6-di-yi-cai-jing-6.m3u8		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0917&tk=2aca1ad9a849		2026-12-20
+http://113.120.243.10:7788/608780988		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=8321&tk=e640d0a1bf70		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0771&tk=a0c4f6cfaba3		2026-12-20
+https://stream1.freetv.fun/ipv6-di-yi-cai-jing-4.m3u8		2026-12-20
+http://116.236.204.18:1234/608780988		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4640&tk=e503191f8e20		2026-12-20
+http://110.154.192.81:7788/608780988		2026-12-20
+https://stream1.freetv.fun/ipv6-di-yi-cai-jing-3.m3u8		2026-12-20
+https://stream1.freetv.fun/di-yi-cai-jing-12.m3u8		2026-12-20
+http://223.247.25.235:1234/608780988		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-11.ctv		2026-12-20
+http://27.223.9.202:4001/rtp/239.253.254.99:8000	1920x1080	2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-18.m3u8		2026-12-20
+https://stream1.freetv.fun/ipv6-sheng-huo-shi-shang-5.m3u8		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-20.ctv		2026-12-20
+http://180.154.73.87:58888/rtp/233.18.204.45:5140	1920x1080	2026-12-20
+https://stream1.freetv.fun/ipv6-sheng-huo-shi-shang-2.m3u8		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-9.m3u8		2026-12-20
+http://nas.hssvm.com:8888/udp/225.1.1.143:5002		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-19.ctv		2026-12-20
+http://118.79.113.114:6000/rtp/226.0.2.84:8584	1920x1080	2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-25.m3u8		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-13.ctv		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-2.ctv		2026-12-20
+http://e1.woc.iiiya.cn:8888/rtp/239.61.2.141:8834		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-12.m3u8		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-14.ctv		2026-12-20
+http://wouu.net:9977/udp/239.93.42.29:5140		2026-12-20
+http://1.56.158.197:4022/rtp/229.58.190.102:5000		2026-12-20
+https://stream1.freetv.fun/sheng-huo-shi-shang-22.m3u8		2026-12-20
+http://124.235.218.154:8800/rtp/239.37.0.38:5540	1920x1080	2026-12-20
+http://124.64.217.222:8686/rtp/239.3.1.126:8001	1920x1080	2026-12-20
+http://114.254.90.217:4022/rtp/239.3.1.126:8001	1920x1080	2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=8104&tk=b53028476470		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1010&tk=e503191f8e20		2026-12-20
+http://123.112.210.241:4022/rtp/239.3.1.126:8001	1920x1080	2026-12-20
+http://36.105.100.208:35455/itv/2000000003000000061.m3u8?cdn=hnbblive		2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-14.m3u8		2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-6.m3u8		2026-12-20
+video://https://live.kankanews.com/huikan?id=10		2026-12-20
+https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-1.m3u8		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4759&tk=7d4ad8f156e3		2026-12-20
+https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-3.m3u8		2026-12-20
+http://36.105.100.208:35455/itv/5000000010000017540.m3u8?cdn=bestzb		2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-12.m3u8		2026-12-20
+https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-14.m3u8		2026-12-20
+http://180.165.56.206:4022/rtp/233.18.204.58:5140	1920x1080	2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-13.ctv		2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-13.m3u8		2026-12-20
+http://180.165.12.42:50001/tsfile/live/0001_41.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-20
+https://stream1.freetv.fun/wu-xing-ti-yu-8.m3u8		2026-12-20
+http://3501776.xyz:35455/itv/5000000010000017540.m3u8?cdn=bestzb		2026-12-20
+https://cdn.iptv8k.top/dl/jrys.php?id=292&time=20240926215313&ip=111.229.253.40		2026-12-20
+https://cdn.iptv8k.top/dl/jrys.php?id=292&amp;time=20240926215313&amp;ip=111.229.253.40		2026-12-20
+http://122.117.71.103:8562/http/61.222.53.250:8081/hls/67/809/ch28.m3u8		2026-12-20
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx	1920x1080	2026-12-20
+https://stream1.freetv.fun/wei-lai-ti-yu-3.m3u8		2026-12-20
+http://62.210.89.250:24696/?id=90ccfa6f4022c11d	1920x1080	2026-12-20
+http://148.135.34.95/mn.php?playurl=http://www.pelotas.org:8278/videolandsport/playlist.m3u8		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1978&tk=e640d0a1bf70		2026-12-20
+http://aktv_stream1.m16tv.cfd/stream/aktv3/null-1/AKTV.m3u8		2026-12-20
+https://cdn.iptv8k.top/dl/jrys.php?id=291&time=20240926215313&ip=111.229.253.40		2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2056&tk=e640d0a1bf70		2026-12-20
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714		2026-12-20
+http://204.12.221.218:8181/3m1080p/fyzq.m3u8		2026-12-20
+http://180.154.73.87:58888/rtp/233.18.204.176:5140	1920x1080	2026-12-20
+http://38.75.136.137:98/gslb/dsdqbv/fyzq.m3u8?auth=test20251009		2026-12-20
+http://117.9.47.27:4022/rtp/225.1.1.137:5002	1920x1080	2026-12-20
+http://180.154.73.187:58888/rtp/233.18.204.177:5140	1920x1080	2026-12-20
+http://60.4.28.142:4000/rtp/239.253.93.231:6409	1920x1080	2026-12-20
+http://1.56.158.197:4022/rtp/229.58.190.6:5000	1920x1080	2026-12-20
+http://60.4.28.14:8077/rtp/239.253.93.211:6389	1920x1080	2026-12-20
+http://60.4.28.142:4000/rtp/239.253.93.211:6389	1920x1080	2026-12-20
+http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=8968&tk=e640d0a1bf70		2026-12-20
+http://27.223.9.202:4001/rtp/239.253.254.144:8000	1920x1080	2026-12-20
+http://124.64.217.222:8686/rtp/239.3.1.164:8001	1920x1080	2026-12-20
+http://114.254.90.217:4022/rtp/239.3.1.164:8001	1920x1080	2026-12-20
+http://103.236.77.205:1900/961930263	1920x1080	2026-12-20
+https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/961930263		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000558		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000559		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806f81c8eb5/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806fb631afe/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071d299009/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071b0e6a2c/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63a15d0ee63f3/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3138605BESTVSMGSMG/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000342		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN79471BESTVSMGSMG/index.m3u8?m3u8_level=2	720x576	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/00005000000000000000000000000251		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6876519BESTVSMGSMG/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/00005000000000000000000000000252		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000553		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN164297BESTVSMGSMG9/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD7833080911839600643336215800		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805155468386877444139298202		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230578/1.m3u8		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230580/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072216f7da/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444593		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226628/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807203543e3/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444588		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380728abccd2/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000518		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226649/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072a6cbbf6/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000519		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226646/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072c62e405/index.m3u8?m3u8_level=2		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000517		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226655/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072463c333/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444600		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226631/1.m3u8		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226626/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4766929BESTVSMGSMG/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000343		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD8790066950704414726368066759		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226725/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000307		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226723/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638729d8aca53/index.m3u8?m3u8_level=2		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000425		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000305		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226736/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000316		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805143433502638082196954568		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805154232409374729511476870		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805147123567411206852572153		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000319		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000310		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226719/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD1097583896160083968342677179		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000312		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226742/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000284		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380726d0ee3b/index.m3u8?m3u8_level=2		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444582		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000318		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000048BESTVSMGSMG/index.m3u8?m3u8_level=2	3840x2160	2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230553/1.m3u8		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226729/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000282		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805145630420992009556577523		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230582/1.m3u8		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230371/1.m3u8		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230336/1.m3u8		2026-12-20
+http://111.48.246.74/000000001000PLTV/88888888/224/3221230584/1.m3u8		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638729b6002c4/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000421		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000314		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226739/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805144459512381444870761474		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380788ba7bed/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000301		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805142106550681606189861515		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000315		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000313		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000320		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226720/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000424		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000531		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078a346161/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000293		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078be5d654/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000291		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000423		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000500		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000348		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226716/1.m3u8		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9805158189928775682657390008		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9456787509941002241787089416		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD1086708833718050816962827426		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6604ddd5cf779/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD9935055570721873923307127370		2026-12-20
+rtsp://111.48.34.138:1554/170000004112/HBGD8884193178146078726126298415		2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077907bdcd/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077f5ca035/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078586a829/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807810519fb/index.m3u8?m3u8_level=2	720x576	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077160c04a/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807743b61bb/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380783f9a29a/index.m3u8?m3u8_level=2	720x576	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078715ba68/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077a61f4f3/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380775932cff/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380764b172c9/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
+rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000539		2026-12-20
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226681/1.m3u8		2026-12-20
+http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8	1066x600	2026-12-20
+https://play.kankanlive.com/live/1698423397390920.m3u8		2026-12-20
+https://play.kankanlive.com/live/1698423272597921.m3u8		2026-12-20
+http://223.78.65.165:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8		2026-12-20
+https://ali-xwl.cztv.com/live/channel02720Pnew.m3u8	1280x720	2026-12-20
+http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://116.77.33.98:44330/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-20
+http://116.77.33.98:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
+http://116.77.33.98:44330/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0		2026-12-20
