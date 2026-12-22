@@ -10409,7 +10409,7 @@ http://gmxw.7766.org:808/hls/102/index.m3u8		2026-12-21
 https://play.kankanlive.com/live/1698234898628961.m3u8	800x600	2026-12-21
 http://play.kankanlive.com/live/1698423397390920.m3u8	720x576	2026-12-18
 http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-19
-http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-19
+http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-22
 http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV1HQ/G_CCTV1HQ.m3u8		2026-12-20
 http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV2HQ/G_CCTV2HQ.m3u8		2026-12-20
 http://shangyanlivodcdn.cmsrict.com/gitv_live/G_CCTV3HQ/G_CCTV3HQ.m3u8		2026-12-20
