@@ -2818,7 +2818,6 @@ https://play.kankanlive.com/live/1698423543275916.m3u8	800x600	2026-12-21
 http://gmxw.7766.org:808/hls/93/index.m3u8		2026-12-24
 http://gmxw.7766.org:808/hls/102/index.m3u8		2026-12-24
 https://play.kankanlive.com/live/1698234898628961.m3u8	800x600	2026-12-21
-http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-19
 http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-22
 http://emby.xlangnan.cn:10316/rtp/239.254.200.48:8012	1920x1080	2026-12-20
 http://liuwenxiaokevin.top:14044/rtp/233.18.204.86:5140	1920x1080	2026-12-20
@@ -3060,17 +3059,58 @@ http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077a61f4f3/index.m
 http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380775932cff/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
 http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380764b172c9/index.m3u8?m3u8_level=2	1920x1080	2026-12-20
 http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8	1066x600	2026-12-20
-https://play.kankanlive.com/live/1698423397390920.m3u8		2026-12-23
-https://play.kankanlive.com/live/1698423272597921.m3u8		2026-12-23
-http://223.78.65.165:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-23
+https://play.kankanlive.com/live/1698423397390920.m3u8	720x576	2026-12-26
+https://play.kankanlive.com/live/1698423272597921.m3u8		2026-12-26
+http://223.78.65.165:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-26
 http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8	1920x1080	2026-12-23
 https://ali-xwl.cztv.com/live/channel02720Pnew.m3u8	1280x720	2026-12-20
-http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-23
+http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-26
 http://116.77.33.98:44330/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0	1280x720	2026-12-23
 http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0	1280x720	2026-12-23
-http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-23
-http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-23
+http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-26
+http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-26
 http://116.77.33.98:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0	1280x720	2026-12-23
 http://116.77.33.98:44330/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0	1280x720	2026-12-23
-http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0		2026-12-23
 http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8		2026-12-25
+http://218.104.239.114:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+http://218.13.139.26:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/6/live.m3u8		2026-12-26
+http://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8	1280x720	2026-12-26
+http://stream.jmtv.com.cn/ngpd/sd/live.m3u8		2026-12-26
+http://liveplus.lzr.com.cn/wlpd/HD/live.m3u8		2026-12-26
+http://srs.iybtv.cn/video/YBTV11/index.m3u8	1920x1080	2026-12-26
+http://d1msejlow1t3l4.cloudfront.net/fta/news11bharat/playlist.m3u8	704x396	2026-12-26
+http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws	1920x1080	2026-12-26
+http://120.238.84.45:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+http://113.25.252.226:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+https://34766-live.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_304.m3u8?auth_key=3333682892-0-0-497cb2bef0028f8b82ffbe5fc1e09208&extra_key=MYIzMzDNkkO34SvKX01HRqWNLlIlMiozsgdPDjQWovHuYHXmqNSxD7au9VtsJAjGivdXyQSnPkh_td3o8B3b9m6609TBdzlyh1LeaB2sz--cF3LdahdXzPicDKFxyqgn5BhCKL15L61x3kKS8FWLkmo7KBjSHXicYd6lxhTiDes	1920x1080	2026-12-26
+http://45.192.97.170:8880/play/153416.m3u8	1920x1080	2026-12-26
+http://113.195.172.192:1808/hls/42/index.m3u8	1920x1080	2026-12-26
+http://122.136.195.178:8085/hls/2/index.m3u8		2026-12-26
+http://122.136.195.178:8085/hls/7/index.m3u8		2026-12-26
+http://122.136.195.178:8085/hls/14/index.m3u8	1920x1080	2026-12-26
+http://111.61.236.247:9081/hls/58/index.m3u8	1920x1080	2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/33/live.m3u8		2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/42/live.m3u8		2026-12-26
+http://222.90.21.30:9901/hls/19/index.m3u8	1920x1080	2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/25/live.m3u8		2026-12-26
+https://live-master.jlntv.cn/jlwshd/sd/live.m3u8	1280x720	2026-12-26
+http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/30/live.m3u8		2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/38/live.m3u8		2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/45/live.m3u8		2026-12-26
+http://60.13.52.236:65500/newlive/live/hls/24/live.m3u8		2026-12-26
+http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-26
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8	1920x1080	2026-12-26
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8	640x360	2026-12-26
+https://cnbc-live.akamaized.net/cnbc/master.m3u8	1920x1080	2026-12-26
+http://188.113.190.13/1/video.m3u8	720x576	2026-12-26
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8	1280x720	2026-12-26
+http://181.78.14.26:4000/play/a00d/index.m3u8	1920x1080	2026-12-26
+http://cdn19.live247stream.com/channely/tv/playlist.m3u8	1920x1080	2026-12-26
+http://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8	1280x720	2026-12-26
+http://219.147.245.238:25480/newlive/live/hls/97/live.m3u8		2026-12-26
+https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8	1280x720	2026-12-26
+http://wms.shared.streamshow.it/telefoggia/mp4:telefoggia/playlist.m3u8	1280x720	2026-12-26
+http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8	854x480	2026-12-26
