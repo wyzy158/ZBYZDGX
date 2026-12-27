@@ -2882,3 +2882,9 @@ http://60.13.52.236:65500/newlive/live/hls/3/live.m3u8		2026-12-27
 http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0	1920x1080	2026-12-27
 http://111.61.236.247:9081/hls/45/index.m3u8	1920x1080	2026-12-27
 http://111.61.236.247:9081/hls/26/index.m3u8	1920x1080	2026-12-27
+http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/d2454bbb542d4613a9db478dab2addfd/2000.m3u8	480x270	2026-12-27
+http://112.27.5.218:9901/tsfile/live/1008_1.m3u8		2026-12-27
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed"		2026-12-27
+http://149.100.11.252:8000/play/a065/index.m3u8		2026-12-27
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8	1920x1080	2026-12-27
+https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8		2026-12-27
