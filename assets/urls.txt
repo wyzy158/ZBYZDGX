@@ -80,7 +80,7 @@ https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.tx
 https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
 https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8
-https://raw.githubusercontent.com/TVBox_live/main/live.txt
+
 
 
 
